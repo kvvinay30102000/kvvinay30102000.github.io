@@ -86,7 +86,7 @@ footer{padding:30px 0;color:var(--dim);font-size:14px;border-top:1px solid var(-
     <div class="role" id="role"></div>
     <h1>Vinay Kademane Virupakshappa</h1>
     <p>SOC and detection engineering student in Erlangen, Germany. I build SIEM detections and SOAR playbooks that turn alerts into fast, analyst-approved containment.</p>
-    <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+    <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Download resume</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
   <div class="term" aria-label="Interactive terminal">
     <div class="bar"><i></i><i></i><i></i><span>guest@vinay-soc</span></div>
@@ -143,7 +143,8 @@ footer{padding:30px 0;color:var(--dim);font-size:14px;border-top:1px solid var(-
   <h2>Let's talk</h2>
   <p class="lead">Open to opportunities in SOC operations, security monitoring and detection engineering.</p>
   <div class="contact">
-    <a class="btn p" href="mailto:vinaykvkv30@gmail.com">vinaykvkv30@gmail.com</a>
+    <a class="btn p" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Download resume (PDF)</a>
+    <a class="btn" href="mailto:vinaykvkv30@gmail.com">vinaykvkv30@gmail.com</a>
     <a class="btn" href="https://www.linkedin.com/in/kvvinay">LinkedIn</a>
     <a class="btn" href="https://github.com/kvvinay30102000">GitHub</a>
     <a class="btn" href="https://tryhackme.com/p/vinaykv">TryHackMe</a>
@@ -194,13 +195,14 @@ type();
 const out=$("out");
 function print(t,c){const d=document.createElement("div");if(c)d.className=c;d.textContent=t;out.appendChild(d);out.scrollTop=out.scrollHeight}
 const C={
- help:()=>"Commands: whoami, skills, projects, experience, education, contact, clear",
+ help:()=>"Commands: whoami, skills, projects, experience, education, resume, contact, clear",
  whoami:()=>"Vinay Kademane Virupakshappa\nM.Sc. ICT student, FAU Erlangen-Nürnberg\nFocus: SIEM, detection engineering, SOC automation",
  skills:()=>D.skills.map(([t,x])=>"- "+t+": "+x.join(", ")).join("\n"),
  projects:()=>D.projects.map(([t,,,l,d])=>"- "+t+" ("+d+")"+(l?"\n  "+l:"")).join("\n"),
  experience:()=>D.tl.map(([d,t])=>"- "+t+" ("+d+")").join("\n"),
  education:()=>D.edu.map(([d,t,p])=>"- "+t+", "+p+" ("+d+")").join("\n"),
  contact:()=>"Email: vinaykvkv30@gmail.com\nLinkedIn: linkedin.com/in/kvvinay\nGitHub: github.com/kvvinay30102000",
+ resume:()=>"Use the Download resume button, or open /Vinay_Kademane_Virupakshappa_Resume.pdf",
  sudo:()=>"Nice try. Alert raised, playbook triggered, IP blocked in 3.1 s.",
 };
 print("Welcome to Vinay's SOC terminal.","c");print("Type help to see what you can do.");
