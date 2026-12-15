@@ -36,6 +36,7 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
 .pill.w{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .pill.a{background:var(--acc);color:#0b0f05;border-color:var(--acc)}
 .ico{width:46px;padding:0;justify-content:center}
+.lg{display:flex;align-items:center;gap:4px;font:12px "JetBrains Mono";color:var(--dim)}.lg button{background:none;border:0;color:var(--dim);font:inherit;cursor:pointer;min-height:44px;padding:0 4px}.lg button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:860px){.nl{display:none}}
 @media(max-width:600px){.logo small{display:none}}
 /* hero */
@@ -135,50 +136,51 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <body>
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#top"><b>vinay<i>.</i></b><small>KADEMANE VIRUPAKSHAPPA</small></a>
-  <div class="nl"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></div>
-  <a class="pill" href="#contact">Contact ↗</a>
+  <div class="nl"><a data-t="0" href="#work">Projects</a><a data-t="1" href="#experience">Experience</a><a data-t="2" href="#about">About</a></div>
+  <a data-t="3" class="pill" href="#contact">Contact ↗</a>
+  <div class="lg" role="group" aria-label="Language"><button data-l="en">EN</button><span>/</span><button data-l="de">DE</button></div>
   <button class="pill ico" id="tt" aria-label="Switch light or dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
 </div></nav>
 
 <header class="hero" id="top">
   <canvas id="cv" aria-label="Interactive particle shield"></canvas>
-  <div class="tag"><div class="wrap mono">Detect early.<br>Investigate with evidence.</div></div>
+  <div class="tag"><div data-t="4" class="wrap mono">Detect early.<br>Investigate with evidence.</div></div>
   <div id="chips"></div>
   <div class="hb"><div class="wrap">
     <div>
-      <div class="mono" style="color:var(--acc)">SOC · Detection engineering · AI security</div>
-      <h1><span class="pre">This is</span>Vinay Kademane <em>Virupakshappa.</em></h1>
+      <div data-t="5" class="mono" style="color:var(--acc)">SOC · Detection engineering · AI security</div>
+      <h1><span data-t="6" class="pre">This is</span>Vinay Kademane <em>Virupakshappa.</em></h1>
     </div>
-    <a class="pill w" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download style="margin-bottom:14px">Download resume ↓</a>
-    <p><span>SOC analyst in the making. Curious by nature, hands-on by habit.</span><a href="#intro">Explore my work ↓</a></p>
+    <a data-t="7" class="pill w" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download style="margin-bottom:14px">Download resume ↓</a>
+    <p><span data-t="8">SOC analyst in the making. Curious by nature, hands-on by habit.</span><a data-t="9" href="#intro">Explore my work ↓</a></p>
   </div></div>
 </header>
 
 <section id="intro"><div class="wrap">
   <div class="intro rv">
-    <h2>Making attacks <em>visible</em>, and response <em>fast.</em></h2>
+    <h2 data-t="10">Making attacks <em>visible</em>, and response <em>fast.</em></h2>
     <div>
-      <p>I build SIEM detections, map them to MITRE ATT&amp;CK and automate the response, while keeping a human in control of anything that could cause harm.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a class="pill a" href="#work">See my projects →</a><a class="pill" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a></div>
+      <p data-t="11">I build SIEM detections, map them to MITRE ATT&amp;CK and automate the response, while keeping a human in control of anything that could cause harm.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a data-t="12" class="pill a" href="#work">See my projects →</a><a data-t="13" class="pill" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a></div>
     </div>
   </div>
   <div class="stats rv" id="stats"></div>
 </div></section>
 
 <section id="work"><div class="wrap">
-  <div class="head rv"><h2>My <em>projects.</em></h2><p>Security research and hands-on SOC labs. Every number comes from my own lab results.</p></div>
+  <div class="head rv"><h2 data-t="14">My <em>projects.</em></h2><p data-t="15">Security research and hands-on SOC labs. Every number comes from my own lab results.</p></div>
   <article class="panel feat rv">
     <div class="vis">
-      <div class="mono">Attack → log field → LLM → action</div>
-      <div><div class="big">0%</div><div class="mono" style="color:var(--red);margin-top:8px">↓ from 28% with a plain system prompt</div><div class="mono" style="margin-top:10px">Cross-tenant leaks with an external policy layer</div></div>
+      <div data-t="16" class="mono">Attack → log field → LLM → action</div>
+      <div><div class="big">0%</div><div data-t="17" class="mono" style="color:var(--red);margin-top:8px">↓ from 28% with a plain system prompt</div><div data-t="18" class="mono" style="margin-top:10px">Cross-tenant leaks with an external policy layer</div></div>
     </div>
     <div class="txt">
-      <div class="mono" style="color:var(--acc)">Featured · AI security research</div>
-      <h3>Can a log entry <em>hijack</em> an AI SOC assistant?</h3>
-      <p>I built a synthetic 4-tenant SOC with about 200 labelled alerts and a local LLM triage assistant (Ollama, Llama 3.1 8B), then hid 40 prompt-injection attacks in log fields like user agents, URLs and email subjects. Three defenses, 720 runs.</p>
-      <div class="kpis"><div><b>720</b><span>test runs</span></div><div><b>78→64%</b><span>accuracy cost of prompt hardening</span></div><div><b>~22%</b><span>suppression still got through</span></div></div>
-      <p><b style="color:var(--ink);font-weight:500">Takeaway:</b> never let the model police itself. Put hard controls outside the LLM and keep a human in the loop.</p>
-      <a class="link" href="https://github.com/kvvinay30102000/soc-prompt-injection">View research on GitHub ↗</a>
+      <div data-t="19" class="mono" style="color:var(--acc)">Featured · AI security research</div>
+      <h3 data-t="20">Can a log entry <em>hijack</em> an AI SOC assistant?</h3>
+      <p data-t="21">I built a synthetic 4-tenant SOC with about 200 labelled alerts and a local LLM triage assistant (Ollama, Llama 3.1 8B), then hid 40 prompt-injection attacks in log fields like user agents, URLs and email subjects. Three defenses, 720 runs.</p>
+      <div class="kpis"><div data-t="22"><b>720</b><span>test runs</span></div><div data-t="23"><b>78→64%</b><span>accuracy cost of prompt hardening</span></div><div data-t="24"><b>~22%</b><span>suppression still got through</span></div></div>
+      <p data-t="25"><b style="color:var(--ink);font-weight:500">Takeaway:</b> never let the model police itself. Put hard controls outside the LLM and keep a human in the loop.</p>
+      <a data-t="26" class="link" href="https://github.com/kvvinay30102000/soc-prompt-injection">View research on GitHub ↗</a>
     </div>
   </article>
   <div class="cards" id="cards"></div>
@@ -187,18 +189,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section class="green" id="focus"><div class="wrap">
   <div class="panel focus rv">
     <div>
-      <div class="mono" style="color:var(--acc)">● Current focus · FAU Erlangen-Nürnberg · 2026</div>
-      <h3>From raw logs to <em>confident decisions.</em></h3>
-      <p style="color:var(--dim)">As an M.Sc. ICT student, I spend my time in labs that look like a real SOC: collecting telemetry, writing detections, simulating attacks and automating the boring parts.</p>
+      <div data-t="27" class="mono" style="color:var(--acc)">● Current focus · FAU Erlangen-Nürnberg · 2026</div>
+      <h3 data-t="28">From raw logs to <em>confident decisions.</em></h3>
+      <p data-t="29" style="color:var(--dim)">As an M.Sc. ICT student, I spend my time in labs that look like a real SOC: collecting telemetry, writing detections, simulating attacks and automating the boring parts.</p>
       <ol id="focusList"></ol>
     </div>
     <div class="hub" aria-hidden="true">
       <svg viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-opacity=".12"><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="36"/><circle cx="50" cy="50" r="48"/></g><g stroke="var(--acc)" stroke-opacity=".35" stroke-dasharray="1 1.5"><line x1="50" y1="50" x2="50" y2="14"/><line x1="50" y1="50" x2="86" y2="50"/><line x1="50" y1="50" x2="50" y2="86"/><line x1="50" y1="50" x2="14" y2="50"/></g></svg>
-      <div class="core"><div><b>SIEM</b><br><small>DETECT · ENRICH · RESPOND</small></div></div>
-      <div class="node" style="left:50%;top:14%">Telemetry</div>
-      <div class="node" style="left:86%;top:50%">Detections</div>
-      <div class="node" style="left:50%;top:86%">Playbooks</div>
-      <div class="node" style="left:14%;top:50%">Analyst</div>
+      <div class="core"><div><b>SIEM</b><br><small data-t="30">DETECT · ENRICH · RESPOND</small></div></div>
+      <div data-t="31" class="node" style="left:50%;top:14%">Telemetry</div>
+      <div data-t="32" class="node" style="left:86%;top:50%">Detections</div>
+      <div data-t="33" class="node" style="left:50%;top:86%">Playbooks</div>
+      <div data-t="34" class="node" style="left:14%;top:50%">Analyst</div>
     </div>
   </div>
 </div></section>
@@ -206,39 +208,39 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 
 <section id="skills"><div class="wrap">
-  <div class="head rv"><h2>The <em>toolkit.</em></h2><p>What I use to detect, investigate and respond.</p></div>
+  <div class="head rv"><h2 data-t="35">The <em>toolkit.</em></h2><p data-t="36">What I use to detect, investigate and respond.</p></div>
   <div class="sk rv" id="sk"></div>
 </div></section>
 
 <section class="green" id="experience"><div class="wrap">
-  <div class="head rv"><h2>Experience &amp; <em>education.</em></h2><p>Software engineering taught me to read logs, find root causes and automate. Now I point those skills at attackers.</p></div>
+  <div class="head rv"><h2 data-t="37">Experience &amp; <em>education.</em></h2><p data-t="38">Software engineering taught me to read logs, find root causes and automate. Now I point those skills at attackers.</p></div>
   <div class="xp rv" id="xp"></div>
 </div></section>
 
 <section id="about"><div class="wrap about rv">
-  <div><div class="mono">About me</div><h2 style="margin-top:16px">The moment an attack becomes <em>visible.</em></h2></div>
+  <div><div data-t="39" class="mono">About me</div><h2 data-t="40" style="margin-top:16px">The moment an attack becomes <em>visible.</em></h2></div>
   <div>
-    <p>I'm an MSc student in Information and Communication Technology at FAU Erlangen-Nürnberg, focused on cybersecurity and security operations. What fascinates me is the moment an attack becomes visible: a burst of failed logins, a suspicious download, a domain that shouldn't be there, and the decisions that follow.</p>
-    <p>I build my skills hands-on: setting up SIEM environments, writing detection rules, simulating attacks in isolated labs, enriching alerts with threat intelligence and automating incident response, always mapping what I see to MITRE ATT&amp;CK.</p>
-    <p><b>What I believe in:</b> detect early, investigate with evidence, automate the repetitive, and keep a human in control of actions that could cause harm.</p>
+    <p data-t="41">I'm an MSc student in Information and Communication Technology at FAU Erlangen-Nürnberg, focused on cybersecurity and security operations. What fascinates me is the moment an attack becomes visible: a burst of failed logins, a suspicious download, a domain that shouldn't be there, and the decisions that follow.</p>
+    <p data-t="42">I build my skills hands-on: setting up SIEM environments, writing detection rules, simulating attacks in isolated labs, enriching alerts with threat intelligence and automating incident response, always mapping what I see to MITRE ATT&amp;CK.</p>
+    <p data-t="43"><b>What I believe in:</b> detect early, investigate with evidence, automate the repetitive, and keep a human in control of actions that could cause harm.</p>
     <div class="facts" id="facts"></div>
   </div>
 </div></section>
 
 <section class="cta green" id="contact"><div class="wrap rv">
-  <div class="mono" style="color:var(--acc)">Open to SOC analyst &amp; working student roles in Germany</div>
-  <h2 style="margin-top:18px">Let's <em>connect.</em></h2>
-  <p>Open to opportunities in SOC operations, security monitoring and detection engineering. Always happy to talk with people in blue-team and security operations.</p>
+  <div data-t="44" class="mono" style="color:var(--acc)">Open to SOC analyst &amp; working student roles in Germany</div>
+  <h2 data-t="45" style="margin-top:18px">Let's <em>connect.</em></h2>
+  <p data-t="46">Open to opportunities in SOC operations, security monitoring and detection engineering. Always happy to talk with people in blue-team and security operations.</p>
   <div class="row">
     <a class="pill a" href="mailto:vinaykvkv30@gmail.com">vinaykvkv30@gmail.com</a>
     <a class="pill" href="https://www.linkedin.com/in/kvvinay">LinkedIn ↗</a>
     <a class="pill" href="https://github.com/kvvinay30102000">GitHub ↗</a>
     <a class="pill" href="https://tryhackme.com/p/vinaykv">TryHackMe ↗</a>
-    <a class="pill w" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a>
+    <a data-t="47" class="pill w" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a>
   </div>
 </div></section>
 
-<footer><div class="wrap"><span>© 2026 Vinay Kademane Virupakshappa · Erlangen, Germany</span><span>Detect early · Investigate with evidence · Keep a human in control</span></div></footer>
+<footer><div class="wrap"><span data-t="48">© 2026 Vinay Kademane Virupakshappa · Erlangen, Germany</span><span data-t="49">Detect early · Investigate with evidence · Keep a human in control</span></div></footer>
 
 <script>
 {
@@ -256,14 +258,41 @@ const D={
   ["Aug 2019 – Jun 2023","B.E. Electronics & Communication","Sir M. Visvesvaraya Institute of Technology, India",["CGPA 8.10/10."]]],
  facts:[["Based in","Erlangen, Germany"],["Languages","English C2 · German B1"],["Awards","Emerging Star 2025 · Employee of the Quarter 2024"],["Looking for","SOC analyst / working student, up to 20 h/week"]]
 };
+const DD={
+ stats:[["2",'+',"Jahre Softwareentwicklung"],["13",'/20',"ATT&CK-Tests erkannt, zuvor 5"],["3,1",' s',"vom Alert bis zur automatischen Sperre"],["0",' %',"mandantenübergreifende Lecks, zuvor 28 %"]],
+ focus:[["Detection Engineering","Eigene Wazuh-Regeln und SPL-Suchen, validiert mit Atomic Red Team."],["Telemetrie zuerst","Sysmon, auditd, Windows-Überwachungsrichtlinien und PowerShell-Logging, bevor eine Regel entsteht."],["SOC-Automatisierung","n8n-Playbooks mit Anreicherung über VirusTotal und Shodan sowie ServiceNow-Tickets."],["Der Mensch entscheidet","Eindämmung nur nach Freigabe durch Analysten, mit Least Privilege und vollständigem Audit-Trail."]],
+ cards:[
+  ["Detection-Coverage-Lab","13",'/20',"Detection Engineering Coverage Lab","20 Atomic-Red-Team-Tests zu 19 ATT&CK-Techniken unter Linux und Windows. Jeder Test wurde als erkannt, nur sichtbar oder verpasst eingestuft. Zuerst habe ich Telemetrielücken geschlossen, dann 8 eigene Wazuh-Regeln geschrieben und die Abdeckung von 5/20 auf 13/20 gesteigert, dokumentiert mit Vorher-nachher-Matrix und ATT&CK-Navigator-Layer.",["Wazuh 4.14","Sysmon","auditd","Atomic Red Team","ATT&CK Navigator"],""],
+  ["SIEM-/SOAR-Pipeline","3,1",' s',"SOC Automation Lab","Wazuh-Detections lösen n8n-Playbooks aus, die Alerts über VirusTotal und Shodan anreichern, das Risiko bewerten und ServiceNow-Incidents anlegen. Drei ATT&CK-zugeordnete Playbooks sperren eine schädliche IP 3,1 s nach dem Alert, etwa 79-mal schneller als manuell.",["Wazuh","n8n","ServiceNow","VirusTotal","Docker"],"https://github.com/kvvinay30102000/soc-automation-lab"],
+  ["In Arbeit · TryHackMe","SPL",'',"Home-SOC-Lab & Blue-Team-Labs","Ein Splunk-Enterprise-Lab unter Windows 11 mit Windows-Event-Logs, Sysmon- und PowerShell-Telemetrie und einer SPL-Detection für jede simulierte ATT&CK-Technik. Auf TryHackMe untersuche ich simulierte Vorfälle: Alert-Triage, IoC-basiertes Threat Hunting in Splunk und Paketanalyse mit Wireshark.",["Splunk","SPL","Sysmon","Wireshark","TryHackMe"],"https://tryhackme.com/p/vinaykv"]],
+ skills:[["Security Operations","Monitoring, Alert-Triage, Incident Response, Threat Hunting, Event-Korrelation, False-Positive-Analyse, Eskalation und Dokumentation."],["SIEM & Detection","Wazuh (eigene Regeln, wazuh-logtest, CDB-Listen, FIM), Splunk SPL, Sysmon, auditd, Windows-Events 4688, 4698, 4104."],["SOAR & Threat Intelligence","n8n-Playbooks, ServiceNow, VirusTotal- und Shodan-APIs, IoC-Anreicherung, Risikobewertung, freigegebene Eindämmung."],["Frameworks & Angriffssimulation","MITRE ATT&CK, ATT&CK Navigator, Atomic Red Team, Hydra, Kali Linux, Detection-Coverage-Matrizen."],["Netzwerksicherheit","Wireshark, PCAP- und Traffic-Analyse, TCP/IP, DNS, HTTP/HTTPS, Firewall-Grundlagen."],["KI-Sicherheit","LLM-Prompt-Injection, Guardrails und Autorisierung außerhalb des Modells, Ollama, Llama 3.1."],["Skripte & Plattformen","Python, PowerShell, Bash, SQL, Git, Docker, Jenkins, AWS, Linux, Windows 11."],["Cloud & Identität","AWS, IAM und Servicekonten nach dem Least-Privilege-Prinzip."]],
+ xp:[["Nov. 2024 – März 2026","Software Engineer","Press Ganey, Bangalore",["Log- und Ursachenanalyse von API-, Datenbank- und Datenverarbeitungsfehlern mit SQL und MongoDB geleitet.","Datenaufnahme über 30+ externe Plattformen validiert und Anomalien vor dem Release erkannt.","Validierung der Datenmigration automatisiert, manueller Aufwand um etwa 80 % reduziert.","Automatisierte Testsuiten in Jenkins CI/CD (Docker, AWS) integriert, Regressionszeit um etwa 50 % verkürzt, etwa 70 % der Dashboard-Tests mit Playwright automatisiert."]],
+  ["Nov. 2023 – Nov. 2024","Software Engineer Trainee","Press Ganey, Bangalore",["Selenium-, Java- und TestNG-Frameworks aufgebaut, die etwa 40 % der Regressionstests automatisieren.","REST-API-Tests, SQL-Datenvalidierung und Fehlertriage, Erfolgsquote der Automatisierung um etwa 15 % verbessert."]],
+  ["Apr. 2026 – heute","M.Sc. Informations- und Kommunikationstechnik","FAU Erlangen-Nürnberg, Deutschland",["Schwerpunkt: Netze und digitale Kommunikation."]],
+  ["Aug. 2019 – Juni 2023","B.E. Elektronik und Kommunikationstechnik","Sir M. Visvesvaraya Institute of Technology, Indien",["Gesamtnote (CGPA) 8,10/10."]]],
+ facts:[["Wohnort","Erlangen, Deutschland"],["Sprachen","Englisch C2 · Deutsch B1"],["Auszeichnungen","Emerging Star 2025 · Employee of the Quarter 2024"],["Gesucht","SOC-Analyst / Werkstudent, bis 20 Std./Woche"]]
+};
+const DE_T=["Projekte", "Erfahrung", "Über mich", "Kontakt ↗", "Früh erkennen.<br>Mit Belegen untersuchen.", "SOC · Detection Engineering · KI-Sicherheit", "Das ist", "Lebenslauf herunterladen ↓", "Angehender SOC-Analyst. Neugierig aus Prinzip, praktisch aus Gewohnheit.", "Meine Arbeit entdecken ↓", "Angriffe <em>sichtbar</em> machen, Reaktion <em>beschleunigen.</em>", "Ich entwickle SIEM-Detections, ordne sie MITRE ATT&amp;CK zu und automatisiere die Reaktion. Dabei behält bei allem, was Schaden anrichten könnte, immer ein Mensch die Kontrolle.", "Meine Projekte →", "Lebenslauf ↓", "Meine <em>Projekte.</em>", "Sicherheitsforschung und praktische SOC-Labs. Alle Zahlen stammen aus meinen eigenen Laborergebnissen.", "Angriff → Logfeld → LLM → Aktion", "↓ von 28 % mit einfachem System-Prompt", "Mandantenübergreifende Datenlecks mit externer Policy-Schicht", "Highlight · KI-Sicherheitsforschung", "Kann ein Logeintrag einen KI-SOC-Assistenten <em>kapern?</em>", "Ich habe ein synthetisches SOC mit 4 Mandanten und rund 200 gelabelten Alerts sowie einen lokalen LLM-Triage-Assistenten (Ollama, Llama 3.1 8B) aufgebaut und 40 Prompt-Injection-Angriffe in Logfeldern wie User-Agents, URLs und E-Mail-Betreffzeilen versteckt. Drei Abwehrmaßnahmen, 720 Durchläufe.", "<b>720</b><span>Testdurchläufe</span>", "<b>78→64 %</b><span>Genauigkeitsverlust durch Prompt-Härtung</span>", "<b>~22 %</b><span>Unterdrückungen blieben erfolgreich</span>", "<b style=\"color:var(--ink);font-weight:500\">Fazit:</b> Das Modell darf sich nie selbst kontrollieren. Harte Kontrollen gehören außerhalb des LLM, und ein Mensch bleibt in der Entscheidung.", "Forschung auf GitHub ansehen ↗", "● Aktueller Fokus · FAU Erlangen-Nürnberg · 2026", "Von Rohdaten zu <em>sicheren Entscheidungen.</em>", "Als M.Sc.-Student der Informations- und Kommunikationstechnik arbeite ich in Labs, die einem echten SOC nachempfunden sind: Telemetrie sammeln, Detections schreiben, Angriffe simulieren und Routinearbeit automatisieren.", "ERKENNEN · REAGIEREN", "Telemetrie", "Detections", "Playbooks", "Analyst", "Mein <em>Werkzeugkasten.</em>", "Womit ich erkenne, untersuche und reagiere.", "Erfahrung &amp; <em>Ausbildung.</em>", "In der Softwareentwicklung habe ich gelernt, Logs zu lesen, Ursachen zu finden und zu automatisieren. Heute setze ich diese Fähigkeiten gegen Angreifer ein.", "Über mich", "Der Moment, in dem ein Angriff <em>sichtbar</em> wird.", "Ich studiere Informations- und Kommunikationstechnik (M.Sc.) an der FAU Erlangen-Nürnberg mit Schwerpunkt Cybersicherheit und Security Operations. Mich fasziniert der Moment, in dem ein Angriff sichtbar wird: eine Welle fehlgeschlagener Logins, ein verdächtiger Download, eine Domain, die nicht dorthin gehört, und die Entscheidungen, die darauf folgen.", "Meine Fähigkeiten baue ich praktisch auf: SIEM-Umgebungen einrichten, Detection-Regeln schreiben, Angriffe in isolierten Labs simulieren, Alerts mit Threat Intelligence anreichern und die Incident Response automatisieren, immer zugeordnet zu MITRE ATT&amp;CK.", "<b>Wofür ich stehe:</b> früh erkennen, mit Belegen untersuchen, Wiederkehrendes automatisieren und bei Aktionen, die Schaden anrichten könnten, immer einen Menschen entscheiden lassen.", "Offen für SOC-Analyst- und Werkstudentenstellen in Deutschland", "Lass uns <em>vernetzen.</em>", "Offen für Möglichkeiten in SOC Operations, Security Monitoring und Detection Engineering. Ich freue mich immer über den Austausch mit Menschen aus Blue Team und Security Operations.", "Lebenslauf (EN) ↓", "© 2026 Vinay Kademane Virupakshappa · Erlangen, Deutschland", "Früh erkennen · Mit Belegen untersuchen · Mensch behält die Kontrolle"];
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
-$("stats").innerHTML=D.stats.map(([n,u,l])=>`<div><b>${e(n)}<small>${e(u)}</small></b><span>${e(l)}</span></div>`).join("");
-$("focusList").innerHTML=D.focus.map(([t,d])=>`<li><div><b>${e(t)}</b><span>${e(d)}</span></div></li>`).join("");
-$("cards").innerHTML=D.cards.map(([k,n,u,t,p,tg,l])=>`<article class="card rv"><div class="mono">${e(k)}</div><div class="n">${e(n)}<small>${e(u)}</small></div><h3>${e(t)}</h3><p>${e(p)}</p><div class="tags">${tg.map(x=>`<span>${e(x)}</span>`).join("")}</div>${l?`<a class="link" href="${e(l)}">${l.includes("github")?"View on GitHub":"View profile"} ↗</a>`:""}</article>`).join("");
-$("sk").innerHTML=D.skills.map(([t,p])=>`<div><h3>${e(t)}</h3><p>${e(p)}</p></div>`).join("");
-$("xp").innerHTML=D.xp.map(([d,t,o,b])=>`<div><div class="mono">${e(d)}</div><h3>${e(t)}<small>${e(o)}</small></h3><ul>${b.map(x=>`<li>${e(x)}</li>`).join("")}</ul></div>`).join("");
-$("facts").innerHTML=D.facts.map(([k,v])=>`<div><span>${e(k)}</span><b style="font-weight:500;text-align:right">${e(v)}</b></div>`).join("");
+const TT=[...document.querySelectorAll("[data-t]")];TT.forEach(el=>el.dataset.en=el.innerHTML);
+let lang="en";
+function render(L){lang=L;const X=L==="de"?DD:D;
+$("stats").innerHTML=X.stats.map(([n,u,l])=>`<div><b>${e(n)}<small>${e(u)}</small></b><span>${e(l)}</span></div>`).join("");
+$("focusList").innerHTML=X.focus.map(([t,d])=>`<li><div><b>${e(t)}</b><span>${e(d)}</span></div></li>`).join("");
+$("cards").innerHTML=X.cards.map(([k,n,u,t,p,tg,l])=>`<article class="card rv"><div class="mono">${e(k)}</div><div class="n">${e(n)}<small>${e(u)}</small></div><h3>${e(t)}</h3><p>${e(p)}</p><div class="tags">${tg.map(x=>`<span>${e(x)}</span>`).join("")}</div>${l?`<a class="link" href="${e(l)}">${l.includes("github")?(L==="de"?"Auf GitHub ansehen":"View on GitHub"):(L==="de"?"Profil ansehen":"View profile")} ↗</a>`:""}</article>`).join("");
+$("sk").innerHTML=X.skills.map(([t,p])=>`<div><h3>${e(t)}</h3><p>${e(p)}</p></div>`).join("");
+$("xp").innerHTML=X.xp.map(([d,t,o,b])=>`<div><div class="mono">${e(d)}</div><h3>${e(t)}<small>${e(o)}</small></h3><ul>${b.map(x=>`<li>${e(x)}</li>`).join("")}</ul></div>`).join("");
+$("facts").innerHTML=X.facts.map(([k,v])=>`<div><span>${e(k)}</span><b style="font-weight:500;text-align:right">${e(v)}</b></div>`).join("");
+TT.forEach(el=>{el.innerHTML=L==="de"?DE_T[+el.dataset.t]:el.dataset.en});
+document.documentElement.lang=L;
+document.querySelectorAll(".lg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+document.querySelectorAll("#cards .rv").forEach(x=>x.classList.add("in"));
+try{localStorage.setItem("lang",L)}catch(_){}
+}
+let L0="en";try{L0=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang")||((navigator.language||"").toLowerCase().startsWith("de")?"de":"en")}catch(_){}
+render(L0==="de"?"de":"en");
+document.querySelectorAll(".lg button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.l)));
 
 const root=document.documentElement;
 try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(_){}
