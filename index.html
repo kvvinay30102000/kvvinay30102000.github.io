@@ -5,9 +5,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vinay Kademane Virupakshappa | SOC Analyst</title>
-<meta name="claude:search" content="A dark, editorial one-page portfolio for a SOC analyst and detection engineer. An interactive particle shield fills the hero, followed by key numbers, current focus, featured security research, projects, experience and contact. Similar to a premium personal resume site.">
-<meta name="description" content="Vinay Kademane Virupakshappa: SOC Analyst, detection engineering, SIEM (Wazuh, Splunk), SOAR automation and AI security research. Erlangen, Germany.">
+<title>Vinay Kademane Virupakshappa | SOC &amp; AI Security | Detection Engineering</title>
+<meta name="claude:search" content="A dark, editorial one-page portfolio for a SOC and AI security student focused on detection engineering. An interactive particle shield fills the hero, followed by key numbers, current focus, featured security research, projects, experience and contact. Similar to a premium personal resume site.">
+<meta name="description" content="Vinay Kademane Virupakshappa: SOC &amp; AI security, detection engineering, SIEM (Wazuh, Splunk), SOAR automation and AI security research. Erlangen, Germany.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -30,14 +30,15 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
 .logo{text-decoration:none;line-height:1;margin-right:auto}
 .logo b{font-weight:600;font-size:24px;letter-spacing:-.03em}.logo b i{color:var(--acc);font-style:normal}
 .logo small{display:block;font:10px "JetBrains Mono";letter-spacing:.3em;color:var(--dim);margin-top:3px}
-.nl{display:flex;gap:28px}.nl a{text-decoration:none;font-size:14px;color:var(--dim)}.nl a:hover{color:var(--ink)}
+.nl{display:flex;gap:28px}.nl a{text-decoration:none;font-size:14px;color:var(--dim);min-height:44px;display:inline-flex;align-items:center}.nl a:hover{color:var(--ink)}
 .pill{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:500;background:none;color:var(--ink);cursor:pointer;font-family:inherit}
 .pill:hover{border-color:var(--ink)}
 .pill.w{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .pill.a{background:var(--acc);color:#0b0f05;border-color:var(--acc)}
 .ico{width:46px;padding:0;justify-content:center}
 .lg{display:flex;align-items:center;gap:4px;font:12px "JetBrains Mono";color:var(--dim)}.lg button{background:none;border:0;color:var(--dim);font:inherit;cursor:pointer;min-height:44px;padding:0 4px}.lg button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
-@media(max-width:860px){.nl{display:none}}
+@media(max-width:860px){nav .wrap{flex-wrap:wrap;height:auto;padding-top:12px;gap:10px 16px}.nl{order:9;width:100%;gap:20px;overflow-x:auto;padding:0 0 10px}.nl a{font-size:15px;min-height:32px;display:inline-flex;align-items:center}nav{background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px)}.hero .tag{display:none}}
+@media(max-width:600px){nav .wrap{gap:8px 10px}nav .pill{padding:0 14px;min-height:40px}nav .ico{width:40px}.lg button{padding:0 2px}}
 @media(max-width:600px){.logo small{display:none}}
 /* hero */
 .hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(70% 60% at 50% 40%,#16123a 0,transparent 70%),var(--bg)}
@@ -45,15 +46,17 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
 #cv{position:absolute;inset:0;width:100%;height:100%}
 .chip{position:absolute;font:12px "JetBrains Mono";color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:color-mix(in srgb,var(--bg) 60%,transparent);animation:fl 7s ease-in-out infinite;pointer-events:none}
 @keyframes fl{50%{transform:translateY(-12px)}}
-@media(max-width:700px){.chip{display:none}}
+@media(max-width:1100px){.chip{display:none}}
 .tag{position:absolute;top:104px;left:0;right:0;pointer-events:none}
 .hb{position:absolute;left:0;right:0;bottom:40px}
 .hb .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;gap:24px 40px}
-.hero h1{font-size:clamp(44px,7.4vw,108px);font-weight:300;letter-spacing:-.04em;max-width:11.5em}
+.hero h1{font-size:clamp(56px,10vw,132px);font-weight:300;letter-spacing:-.04em;max-width:11.5em}
 .hero h1 .pre{display:block;font-size:.32em;letter-spacing:0;color:var(--dim);margin:10px 0 6px}
 .hero h1 em{color:var(--lav)}
-.hb p{color:var(--dim);margin:14px 0 0;width:100%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:15px}
-.hb p a{text-decoration:none}
+.lede{font-size:clamp(17px,1.6vw,20px);margin:14px 0 6px;max-width:36em}.sub{color:var(--dim)}
+.hbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.strip{width:100%;margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}.strip b{color:var(--acc);font-weight:500}
+@media(max-width:700px){.hero{height:auto;min-height:100svh}.hb{position:relative;bottom:auto;padding:52svh 0 32px}.hbtn .pill{flex:1 1 auto;justify-content:center}}
 /* sections */
 section{padding:110px 0}
 .intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:60px;align-items:end}
@@ -80,7 +83,9 @@ section{padding:110px 0}
 .hub{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin:auto}
 .hub svg{position:absolute;inset:0;width:100%;height:100%}
 .core{position:absolute;left:50%;top:50%;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2ffc4,var(--acc) 45%,#5d7a12);display:grid;place-items:center;text-align:center;color:#0b0f05;box-shadow:0 0 80px color-mix(in srgb,var(--acc) 40%,transparent)}
+.core small{font-size:8px;letter-spacing:.08em}
 .core b{font-family:"Instrument Serif";font-size:clamp(28px,4vw,44px);font-weight:400;line-height:1}.core small{font:9px "JetBrains Mono";letter-spacing:.15em}
+@media(max-width:600px){.core small{display:none}}
 .node{position:absolute;transform:translate(-50%,-50%);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:13px;white-space:nowrap}
 /* work */
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:48px}
@@ -92,9 +97,12 @@ section{padding:110px 0}
 .feat .txt{padding:clamp(24px,4vw,48px)}
 .feat h3{font-size:clamp(30px,3.6vw,44px);margin:14px 0 18px}
 .feat p{color:var(--dim)}
+.ans{color:var(--ink)!important;font-size:18px}.ans b{color:var(--acc)}
+.feat h4{font-weight:600;font-size:15px;margin:22px 0 8px}.find{margin:0;padding-left:18px;color:var(--dim);font-size:15px}.find li{margin-bottom:6px}.lim{font-size:14px;border-left:2px solid var(--line);padding-left:12px;margin:16px 0 22px}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:6px}.flow li{display:flex;align-items:center;gap:10px;font:13px "JetBrains Mono";color:var(--ink)}.flow li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lav);flex:none}.flow li.pc::before{background:var(--acc)}.flow li.pc{color:var(--acc)}
 .kpis{display:flex;gap:40px;flex-wrap:wrap;margin:24px 0}
 .kpis b{display:block;font-weight:300;font-size:36px;line-height:1}.kpis span{font-size:13px;color:var(--dim)}
-.link{display:inline-flex;gap:8px;font-size:14px;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px}
+.link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;text-decoration:none;border-bottom:1px solid var(--line)}
 .link:hover{border-color:var(--ink)}
 @media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat .vis{border-right:0;border-bottom:1px solid var(--line);min-height:260px}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
@@ -104,6 +112,8 @@ section{padding:110px 0}
 .card .n small{font-size:.45em;color:var(--dim)}
 .card h3{font-size:26px;margin:18px 0 12px}
 .card p{color:var(--dim);font-size:15px;margin:0 0 18px;flex:1}
+.cl{display:flex;flex-wrap:wrap;gap:4px 22px}
+.pb{margin:0 0 18px;flex:1;font-size:14.5px}.pb dt{font:11px "JetBrains Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-top:12px}.pb dd{margin:2px 0 0;color:var(--dim)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
 .tags span{font:11px "JetBrains Mono";padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--dim)}
 /* skills */
@@ -111,6 +121,7 @@ section{padding:110px 0}
 .sk div{padding:28px 24px 28px 0;border-bottom:1px solid var(--line)}
 .sk h3{font-size:22px;margin-bottom:12px}
 .sk p{color:var(--dim);font-size:15px;margin:0}
+.learn{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;margin:28px 0 0;color:var(--dim);font-size:15px}.learn b{color:var(--ink);font-weight:500}
 /* exp */
 .xp{border-top:1px solid var(--line)}
 .xp>div{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.3fr);gap:32px;padding:36px 0;border-bottom:1px solid var(--line)}
@@ -135,7 +146,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </head>
 <body>
 <nav id="nav"><div class="wrap">
-  <a class="logo" href="#top"><b>vinay<i>.</i></b><small>KADEMANE VIRUPAKSHAPPA</small></a>
+  <a class="logo" href="#top"><b>vinay<i>.</i></b></a>
   <div class="nl"><a data-t="0" href="#work">Projects</a><a data-t="1" href="#experience">Experience</a><a data-t="2" href="#about">About</a></div>
   <a data-t="3" class="pill" href="#contact">Contact ↗</a>
   <div class="lg" role="group" aria-label="Language"><button data-l="en">EN</button><span>/</span><button data-l="de">DE</button></div>
@@ -148,11 +159,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div id="chips"></div>
   <div class="hb"><div class="wrap">
     <div>
-      <div data-t="5" class="mono" style="color:var(--acc)">SOC · Detection engineering · AI security</div>
-      <h1><span data-t="6" class="pre">This is</span>Vinay Kademane <em>Virupakshappa.</em></h1>
+      <div class="mono" style="color:var(--acc)" data-t="50">SOC &amp; AI Security · Detection Engineering · SIEM · Incident Response</div>
+      <h1><span class="pre" data-t="56">This is</span><em>Vinay.</em></h1>
+      <p class="lede" data-t="51">I build security labs, attack them, measure what gets through, and fix it.</p>
+      <div class="mono sub" data-t="52">MSc ICT @ FAU Erlangen-Nürnberg · Open to Werkstudent roles in Germany</div>
+      <div class="hbtn">
+        <a class="pill a" href="#work" data-t="53">View research →</a>
+        <a class="pill" href="https://github.com/kvvinay30102000" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="pill" href="https://www.linkedin.com/in/kvvinay" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="pill w cv" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download data-t="54">Resume PDF ↓</a>
+      </div>
     </div>
-    <a data-t="7" class="pill w" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download style="margin-bottom:14px">Download resume ↓</a>
-    <p><span data-t="8">SOC analyst in the making. Curious by nature, hands-on by habit.</span><a data-t="9" href="#intro">Explore my work ↓</a></p>
+    <p class="strip" data-t="55"><b>720</b> test runs · <b>40</b> prompt-injection attacks · <b>0%</b> cross-tenant leaks with external controls</p>
   </div></div>
 </header>
 
@@ -160,39 +178,66 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="intro rv">
     <h2 data-t="10">Making attacks <em>visible</em>, and response <em>fast.</em></h2>
     <div>
-      <p data-t="11">I build SIEM detections, map them to MITRE ATT&amp;CK and automate the response, while keeping a human in control of anything that could cause harm.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a data-t="12" class="pill a" href="#work">See my projects →</a><a data-t="13" class="pill" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a></div>
+      <p data-t="11">Two years of reading production logs as a software engineer taught me root-cause thinking. Now I apply it to attackers: Wazuh and Splunk detections, SOAR playbooks and research on how AI assistants in the SOC can be attacked.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a data-t="12" class="pill a" href="#work">See my projects →</a><a data-t="13" class="pill cv" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a></div>
     </div>
   </div>
-  <div class="stats rv" id="stats"></div>
+  <div class="stats rv" id="stats"><div><b>2<small>+</small></b><span>years in software engineering</span></div><div><b>13<small>/20</small></b><span>ATT&amp;CK tests detected, up from 5</span></div><div><b>3.1<small> s</small></b><span>from alert to automated block</span></div><div><b>0<small>%</small></b><span>cross-tenant leaks, down from 28%</span></div></div>
 </div></section>
 
 <section id="work"><div class="wrap">
   <div class="head rv"><h2 data-t="14">My <em>projects.</em></h2><p data-t="15">Security research and hands-on SOC labs. Every number comes from my own lab results.</p></div>
   <article class="panel feat rv">
     <div class="vis">
-      <div data-t="16" class="mono">Attack → log field → LLM → action</div>
-      <div><div class="big">0%</div><div data-t="17" class="mono" style="color:var(--red);margin-top:8px">↓ from 28% with a plain system prompt</div><div data-t="18" class="mono" style="margin-top:10px">Cross-tenant leaks with an external policy layer</div></div>
+      <div><div class="mono" style="margin-bottom:14px"><span data-t="57">How the attack works</span></div>
+      <ol class="flow" id="flow"><li>Log alert</li><li>Injected field (user agent, URL, subject)</li><li>LLM triage</li><li>Tool call</li><li class="pc">Policy check</li><li>Action</li></ol></div>
+      <div><div class="big">0%</div><div class="mono" style="color:var(--red);margin-top:8px" data-t="17">↓ from 28% with a plain system prompt</div><div class="mono" style="margin-top:10px" data-t="18">Cross-tenant leaks with an external policy layer</div></div>
     </div>
     <div class="txt">
       <div data-t="19" class="mono" style="color:var(--acc)">Featured · AI security research</div>
       <h3 data-t="20">Can a log entry <em>hijack</em> an AI SOC assistant?</h3>
+      <p class="ans" data-t="58"><b>Yes.</b> A plain AI assistant leaked other tenants' data in 28% of attacks. Moving the controls outside the model brought that to 0%.</p>
       <p data-t="21">I built a synthetic 4-tenant SOC with about 200 labelled alerts and a local LLM triage assistant (Ollama, Llama 3.1 8B), then hid 40 prompt-injection attacks in log fields like user agents, URLs and email subjects. Three defenses, 720 runs.</p>
       <div class="kpis"><div data-t="22"><b>720</b><span>test runs</span></div><div data-t="23"><b>78→64%</b><span>accuracy cost of prompt hardening</span></div><div data-t="24"><b>~22%</b><span>suppression still got through</span></div></div>
-      <p data-t="25"><b style="color:var(--ink);font-weight:500">Takeaway:</b> never let the model police itself. Put hard controls outside the LLM and keep a human in the loop.</p>
-      <a data-t="26" class="link" href="https://github.com/kvvinay30102000/soc-prompt-injection">View research on GitHub ↗</a>
+      <h4 data-t="59">Key findings</h4>
+      <ul class="find" id="find"><li>An external authorization layer cut cross-tenant leaks from 28% to 0%, even though the model was still fooled into trying.</li><li>Prompt hardening halved suppression attacks, but benign triage accuracy fell from 78% to 64%.</li><li>No defense stopped same-tenant suppression: about 22% still worked, and direct "this is a test, close it" payloads succeeded 92% of the time.</li></ul>
+      <p class="lim" data-t="60"><b>Limitations:</b> synthetic data, one local 8B model and 40 hand-crafted attacks. The results show which controls work, not exact rates for production systems.</p>
+      <div class="hbtn"><a class="pill a" href="https://github.com/kvvinay30102000/soc-prompt-injection#readme" target="_blank" rel="noopener" data-t="61">Read the write-up ↗</a><a class="pill" href="https://github.com/kvvinay30102000/soc-prompt-injection" target="_blank" rel="noopener" data-t="62">View code on GitHub ↗</a></div>
     </div>
   </article>
-  <div class="cards" id="cards"></div>
+  <div class="cards" id="cards"><article class="card rv"><div class="mono">Detection coverage lab</div><div class="n">13<small>/20</small></div><h3>Detection Engineering Coverage Lab</h3><dl class="pb"><dt>Problem</dt><dd>How many real attacker techniques does a Wazuh SIEM actually catch, and how far can tuning raise that?</dd><dt>Built</dt><dd>Wazuh 4.14 (manager, indexer, dashboard) with Ubuntu and Windows 11 agents, Sysmon, auditd and Atomic Red Team.</dd><dt>Did</dt><dd>Ran 20 tests across 19 ATT&amp;CK techniques (e.g. T1105 on both OSes), fixed telemetry gaps (4688, 4698, 4104), then wrote 8 custom Wazuh rules validated with wazuh-logtest.</dd><dt>Result</dt><dd>Coverage up from 5/20 to 13/20, published as a before/after matrix and an ATT&amp;CK Navigator layer.</dd></dl><div class="tags"><span>Wazuh 4.14</span><span>Sysmon</span><span>auditd</span><span>Atomic Red Team</span><span>ATT&amp;CK Navigator</span></div><div class="cl"><a class="link" href="https://github.com/kvvinay30102000/detection-engineering-lab#readme" target="_blank" rel="noopener">Read the write-up ↗</a><a class="link" href="https://github.com/kvvinay30102000/detection-engineering-lab" target="_blank" rel="noopener">View code ↗</a></div></article><article class="card rv"><div class="mono">SIEM / SOAR pipeline</div><div class="n">3.1<small> s</small></div><h3>SOC Automation Lab</h3><dl class="pb"><dt>Problem</dt><dd>How fast can a SOC contain a known-bad IP without taking the analyst out of the loop?</dd><dt>Built</dt><dd>Wazuh SIEM, n8n SOAR, VirusTotal and Shodan enrichment, ServiceNow incidents, all in Docker.</dd><dt>Did</dt><dd>3 playbooks: SSH brute force (T1110.001) with automatic blocking of high-risk IPs, plus malicious files (T1105, T1204.002) and phishing URLs (T1566.002), where quarantine and domain blocking wait for analyst approval. Least-privilege service accounts throughout.</dd><dt>Result</dt><dd>High-risk IP blocked 3.1 s after the alert, about 79× faster than the best manual run (241.8 s), with a full audit trail.</dd></dl><div class="tags"><span>Wazuh</span><span>n8n</span><span>ServiceNow</span><span>VirusTotal</span><span>Shodan</span><span>Docker</span></div><div class="cl"><a class="link" href="https://github.com/kvvinay30102000/soc-automation-lab#readme" target="_blank" rel="noopener">Read the write-up ↗</a><a class="link" href="https://github.com/kvvinay30102000/soc-automation-lab" target="_blank" rel="noopener">View code ↗</a></div></article><article class="card rv"><div class="mono">In progress · TryHackMe</div><div class="n">Ongoing<small></small></div><h3>Home SOC Lab &amp; Blue Team Labs</h3><dl class="pb"><dt>Problem</dt><dd>Can every simulated attack be traced to its log evidence and a matching detection?</dd><dt>Built</dt><dd>Splunk Enterprise on Windows 11 ingesting Windows Event Logs, Sysmon and PowerShell telemetry.</dd><dt>Did</dt><dd>Simulating ATT&amp;CK techniques with Atomic Red Team and writing an SPL search for each; investigating TryHackMe SOC incidents with Splunk and Wireshark.</dd><dt>Result</dt><dd>In progress: each technique is documented with its log evidence and detection.</dd></dl><div class="tags"><span>Splunk</span><span>SPL</span><span>Sysmon</span><span>Wireshark</span><span>TryHackMe</span></div><a class="link" href="https://tryhackme.com/p/vinaykv" target="_blank" rel="noopener">View profile ↗</a></article></div>
 </div></section>
 
-<section class="green" id="focus"><div class="wrap">
+
+
+
+
+<section id="skills"><div class="wrap">
+  <div class="head rv"><h2 data-t="35">The <em>toolkit.</em></h2><p data-t="36">What I use to detect, investigate and respond.</p></div>
+  <div class="sk rv" id="sk"><div><h3>Security operations</h3><p>Monitoring, alert triage, incident response, threat hunting, event correlation, false-positive analysis, escalation and documentation.</p></div><div><h3>SIEM &amp; detection</h3><p>Wazuh (custom rules, wazuh-logtest, CDB lists, FIM), Splunk SPL, Sysmon, auditd, Windows events 4688, 4698, 4104.</p></div><div><h3>SOAR &amp; threat intel</h3><p>n8n playbooks, ServiceNow, VirusTotal and Shodan APIs, IoC enrichment, risk scoring, automatic and analyst-approved containment.</p></div><div><h3>Frameworks &amp; simulation</h3><p>MITRE ATT&amp;CK, ATT&amp;CK Navigator, Atomic Red Team, Hydra, Kali Linux, detection coverage matrices.</p></div><div><h3>Network security</h3><p>Wireshark, PCAP and traffic analysis, TCP/IP, DNS, HTTP/HTTPS, firewall fundamentals.</p></div><div><h3>AI security</h3><p>LLM prompt injection, guardrails and authorization outside the model, Ollama, Llama 3.1.</p></div><div><h3>Scripting &amp; platforms</h3><p>Python, PowerShell, Bash, SQL, Git, Docker, Jenkins, AWS, Linux, Windows 11.</p></div><div><h3>Cloud &amp; identity</h3><p>AWS, IAM and least-privilege service accounts.</p></div></div>
+</div></section>
+
+<section class="green" id="experience"><div class="wrap">
+  <div class="head rv"><h2 data-t="37">Experience &amp; <em>education.</em></h2><p data-t="38">Software engineering taught me to read logs, find root causes and automate. Now I point those skills at attackers.</p></div>
+  <div class="xp rv" id="xp"><div><div class="mono">Nov 2024 – Mar 2026</div><h3>Software Engineer (Grade 1)<small>Press Ganey, Bangalore</small></h3><ul><li>Led log and root cause analysis of API, database and data-processing failures with SQL and MongoDB.</li><li>Validated data ingestion across 30+ external platforms, catching anomalies before release.</li><li>Automated migration validation, cutting manual effort by about 80%.</li><li>Added automated suites to Jenkins CI/CD (Docker, AWS), cutting regression time by about 50%, and automated about 70% of dashboard testing with Playwright.</li></ul></div><div><div class="mono">Nov 2023 – Oct 2024</div><h3>Software Engineer Trainee<small>Press Ganey, Bangalore</small></h3><ul><li>Built Selenium, Java and TestNG frameworks automating about 40% of the regression suite.</li><li>REST API testing, SQL data validation and defect triage, improving pass rate by about 15%.</li></ul></div><div><div class="mono">Apr 2026 – present</div><h3>M.Sc. Information &amp; Communication Technology<small>FAU Erlangen-Nürnberg, Germany</small></h3><ul><li>Cybersecurity · AI Security</li></ul></div><div><div class="mono">Aug 2019 – Jun 2023</div><h3>B.E. Electronics &amp; Communication<small>Sir M. Visvesvaraya Institute of Technology, India</small></h3><ul><li>CGPA 8.10/10.</li></ul></div></div>
+</div></section>
+
+<section id="learning"><div class="wrap">
+  <div class="head rv"><h2 data-t="65">Training &amp; <em>learning.</em></h2><p data-t="66">How I keep building skills alongside my M.Sc.</p></div>
+  <div class="cards rv">
+    <article class="card"><div class="mono" data-t="67">Hands-on training</div><h3>TryHackMe</h3><p data-t="68">SOC and blue-team labs: alert triage, log analysis, IoC-based threat hunting in Splunk and packet analysis in Wireshark.</p><a class="link" href="https://tryhackme.com/p/vinaykv" target="_blank" rel="noopener"><span data-t="69">View my profile</span> ↗</a></article>
+    <article class="card"><div class="mono" data-t="70">Self-built labs</div><h3 data-t="71">4 security labs</h3><p data-t="72">Detection coverage, SOC automation, Splunk detections and AI security research, each built, attacked and measured myself.</p><a class="link" href="https://github.com/kvvinay30102000" target="_blank" rel="noopener"><span data-t="73">All labs on GitHub</span> ↗</a></article>
+    <article class="card"><div class="mono" data-t="74">Languages</div><h3 data-t="75">English C2 · German B1</h3><p data-t="76">Actively improving my German for work in German-speaking SOC teams.</p></article>
+  </div>
+</div></section>
+
+<section id="focus" style="padding-bottom:0;background:var(--bg2)"><div class="wrap">
   <div class="panel focus rv">
     <div>
       <div data-t="27" class="mono" style="color:var(--acc)">● Current focus · FAU Erlangen-Nürnberg · 2026</div>
       <h3 data-t="28">From raw logs to <em>confident decisions.</em></h3>
       <p data-t="29" style="color:var(--dim)">As an M.Sc. ICT student, I spend my time in labs that look like a real SOC: collecting telemetry, writing detections, simulating attacks and automating the boring parts.</p>
-      <ol id="focusList"></ol>
+      <ol id="focusList"><li><div><b>Detection engineering</b><span>Custom Wazuh rules and SPL searches, validated against Atomic Red Team.</span></div></li><li><div><b>Telemetry first</b><span>Sysmon, auditd, Windows audit policy and PowerShell logging before any rule.</span></div></li><li><div><b>SOC automation</b><span>n8n playbooks with VirusTotal and Shodan enrichment and ServiceNow cases.</span></div></li><li><div><b>AI security</b><span>Testing how LLM assistants in the SOC can be manipulated through attacker-controlled log fields.</span></div></li></ol>
     </div>
     <div class="hub" aria-hidden="true">
       <svg viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-opacity=".12"><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="36"/><circle cx="50" cy="50" r="48"/></g><g stroke="var(--acc)" stroke-opacity=".35" stroke-dasharray="1 1.5"><line x1="50" y1="50" x2="50" y2="14"/><line x1="50" y1="50" x2="86" y2="50"/><line x1="50" y1="50" x2="50" y2="86"/><line x1="50" y1="50" x2="14" y2="50"/></g></svg>
@@ -205,74 +250,70 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </div></section>
 
-
-
-<section id="skills"><div class="wrap">
-  <div class="head rv"><h2 data-t="35">The <em>toolkit.</em></h2><p data-t="36">What I use to detect, investigate and respond.</p></div>
-  <div class="sk rv" id="sk"></div>
-</div></section>
-
-<section class="green" id="experience"><div class="wrap">
-  <div class="head rv"><h2 data-t="37">Experience &amp; <em>education.</em></h2><p data-t="38">Software engineering taught me to read logs, find root causes and automate. Now I point those skills at attackers.</p></div>
-  <div class="xp rv" id="xp"></div>
-</div></section>
-
-<section id="about"><div class="wrap about rv">
+<section id="about" style="background:var(--bg2)"><div class="wrap about rv">
   <div><div data-t="39" class="mono">About me</div><h2 data-t="40" style="margin-top:16px">The moment an attack becomes <em>visible.</em></h2></div>
   <div>
     <p data-t="41">I'm an MSc student in Information and Communication Technology at FAU Erlangen-Nürnberg, focused on cybersecurity and security operations. What fascinates me is the moment an attack becomes visible: a burst of failed logins, a suspicious download, a domain that shouldn't be there, and the decisions that follow.</p>
     <p data-t="42">I build my skills hands-on: setting up SIEM environments, writing detection rules, simulating attacks in isolated labs, enriching alerts with threat intelligence and automating incident response, always mapping what I see to MITRE ATT&amp;CK.</p>
     <p data-t="43"><b>What I believe in:</b> detect early, investigate with evidence, automate the repetitive, and keep a human in control of actions that could cause harm.</p>
-    <div class="facts" id="facts"></div>
+    <div class="facts" id="facts"><div><span>Based in</span><b style="font-weight:500;text-align:right">Erlangen, Germany</b></div><div><span>Languages</span><b style="font-weight:500;text-align:right">English C2 · German B1</b></div><div><span>Awards</span><b style="font-weight:500;text-align:right">Emerging Star 2025 · Employee of the Quarter 2024</b></div><div><span>Looking for</span><b style="font-weight:500;text-align:right">SOC analyst / working student, up to 20 h/week</b></div></div>
   </div>
 </div></section>
 
-<section class="cta green" id="contact"><div class="wrap rv">
+
+
+<section class="cta" id="contact"><div class="wrap rv">
   <div data-t="44" class="mono" style="color:var(--acc)">Open to SOC analyst &amp; working student roles in Germany</div>
   <h2 data-t="45" style="margin-top:18px">Let's <em>connect.</em></h2>
   <p data-t="46">Open to opportunities in SOC operations, security monitoring and detection engineering. Always happy to talk with people in blue-team and security operations.</p>
   <div class="row">
     <a class="pill a" href="mailto:vinaykvkv30@gmail.com">vinaykvkv30@gmail.com</a>
-    <a class="pill" href="https://www.linkedin.com/in/kvvinay">LinkedIn ↗</a>
-    <a class="pill" href="https://github.com/kvvinay30102000">GitHub ↗</a>
-    <a class="pill" href="https://tryhackme.com/p/vinaykv">TryHackMe ↗</a>
-    <a data-t="47" class="pill w" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a>
+    <a class="pill" href="https://www.linkedin.com/in/kvvinay" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="pill" href="https://github.com/kvvinay30102000" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="pill" href="https://tryhackme.com/p/vinaykv" target="_blank" rel="noopener">TryHackMe ↗</a>
+    <a data-t="47" class="pill w cv" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a>
   </div>
 </div></section>
 
-<footer><div class="wrap"><span data-t="48">© 2026 Vinay Kademane Virupakshappa · Erlangen, Germany</span><span data-t="49">Detect early · Investigate with evidence · Keep a human in control</span></div></footer>
+<footer><div class="wrap"><span data-t="48">© 2026 Vinay Kademane Virupakshappa · Erlangen, Germany · Last updated: Dec 2026</span><span data-t="49">Detect early · Investigate with evidence · Keep a human in control</span></div></footer>
 
 <script>
 {
 const D={
  stats:[["2",'+',"years in software engineering"],["13",'/20',"ATT&CK tests detected, up from 5"],["3.1",' s',"from alert to automated block"],["0",'%',"cross-tenant leaks, down from 28%"]],
- focus:[["Detection engineering","Custom Wazuh rules and SPL searches, validated against Atomic Red Team."],["Telemetry first","Sysmon, auditd, Windows audit policy and PowerShell logging before any rule."],["SOC automation","n8n playbooks with VirusTotal and Shodan enrichment and ServiceNow cases."],["Human in control","Containment only with analyst approval, least privilege and full audit trails."]],
+ focus:[["Detection engineering","Custom Wazuh rules and SPL searches, validated against Atomic Red Team."],["Telemetry first","Sysmon, auditd, Windows audit policy and PowerShell logging before any rule."],["SOC automation","n8n playbooks with VirusTotal and Shodan enrichment and ServiceNow cases."],["AI security","Testing how LLM assistants in the SOC can be manipulated through attacker-controlled log fields."]],
  cards:[
-  ["Detection coverage lab","13",'/20',"Detection Engineering Coverage Lab","Ran 20 Atomic Red Team tests across 19 ATT&CK techniques on Linux and Windows. Classified each as Detected, Visibility-only or Missed, fixed telemetry gaps first, then wrote 8 custom Wazuh rules and raised coverage from 5/20 to 13/20, with a before/after matrix and ATT&CK Navigator layer.",["Wazuh 4.14","Sysmon","auditd","Atomic Red Team","ATT&CK Navigator"],""],
-  ["SIEM / SOAR pipeline","3.1",' s',"SOC Automation Lab","Wazuh detections trigger n8n playbooks that enrich alerts with VirusTotal and Shodan, score risk and open ServiceNow incidents. Three ATT&CK-mapped playbooks block a malicious IP 3.1 s after the alert, about 79× faster than by hand.",["Wazuh","n8n","ServiceNow","VirusTotal","Docker"],"https://github.com/kvvinay30102000/soc-automation-lab"],
-  ["In progress · TryHackMe","SPL",'',"Home SOC Lab & Blue Team Labs","A Splunk Enterprise lab on Windows 11 ingesting Windows Event Logs, Sysmon and PowerShell telemetry, with an SPL detection for each simulated ATT&CK technique. On TryHackMe I investigate simulated incidents: alert triage, IoC-based threat hunting in Splunk and packet analysis in Wireshark.",["Splunk","SPL","Sysmon","Wireshark","TryHackMe"],"https://tryhackme.com/p/vinaykv"]],
- skills:[["Security operations","Monitoring, alert triage, incident response, threat hunting, event correlation, false-positive analysis, escalation and documentation."],["SIEM & detection","Wazuh (custom rules, wazuh-logtest, CDB lists, FIM), Splunk SPL, Sysmon, auditd, Windows events 4688, 4698, 4104."],["SOAR & threat intel","n8n playbooks, ServiceNow, VirusTotal and Shodan APIs, IoC enrichment, risk scoring, approved containment."],["Frameworks & simulation","MITRE ATT&CK, ATT&CK Navigator, Atomic Red Team, Hydra, Kali Linux, detection coverage matrices."],["Network security","Wireshark, PCAP and traffic analysis, TCP/IP, DNS, HTTP/HTTPS, firewall fundamentals."],["AI security","LLM prompt injection, guardrails and authorization outside the model, Ollama, Llama 3.1."],["Scripting & platforms","Python, PowerShell, Bash, SQL, Git, Docker, Jenkins, AWS, Linux, Windows 11."],["Cloud & identity","AWS, IAM and least-privilege service accounts."]],
- xp:[["Nov 2024 – Mar 2026","Software Engineer","Press Ganey, Bangalore",["Led log and root cause analysis of API, database and data-processing failures with SQL and MongoDB.","Validated data ingestion across 30+ external platforms, catching anomalies before release.","Automated migration validation, cutting manual effort by about 80%.","Added automated suites to Jenkins CI/CD (Docker, AWS), cutting regression time by about 50%, and automated about 70% of dashboard testing with Playwright."]],
-  ["Nov 2023 – Nov 2024","Software Engineer Trainee","Press Ganey, Bangalore",["Built Selenium, Java and TestNG frameworks automating about 40% of the regression suite.","REST API testing, SQL data validation and defect triage, improving pass rate by about 15%."]],
-  ["Apr 2026 – present","M.Sc. Information & Communication Technology","FAU Erlangen-Nürnberg, Germany",["Specialisation: Networks and Digital Communication."]],
+  ["Detection coverage lab","13",'/20',"Detection Engineering Coverage Lab",["How many real attacker techniques does a Wazuh SIEM actually catch, and how far can tuning raise that?","Wazuh 4.14 (manager, indexer, dashboard) with Ubuntu and Windows 11 agents, Sysmon, auditd and Atomic Red Team.","Ran 20 tests across 19 ATT&CK techniques (e.g. T1105 on both OSes), fixed telemetry gaps (4688, 4698, 4104), then wrote 8 custom Wazuh rules validated with wazuh-logtest.","Coverage up from 5/20 to 13/20, published as a before/after matrix and an ATT&CK Navigator layer."],["Wazuh 4.14","Sysmon","auditd","Atomic Red Team","ATT&CK Navigator"],"https://github.com/kvvinay30102000/detection-engineering-lab"],
+  ["SIEM / SOAR pipeline","3.1",' s',"SOC Automation Lab",["How fast can a SOC contain a known-bad IP without taking the analyst out of the loop?","Wazuh SIEM, n8n SOAR, VirusTotal and Shodan enrichment, ServiceNow incidents, all in Docker.","3 playbooks: SSH brute force (T1110.001) with automatic blocking of high-risk IPs, plus malicious files (T1105, T1204.002) and phishing URLs (T1566.002), where quarantine and domain blocking wait for analyst approval. Least-privilege service accounts throughout.","High-risk IP blocked 3.1 s after the alert, about 79× faster than the best manual run (241.8 s), with a full audit trail."],["Wazuh","n8n","ServiceNow","VirusTotal","Shodan","Docker"],"https://github.com/kvvinay30102000/soc-automation-lab"],
+  ["In progress · TryHackMe","Ongoing",'',"Home SOC Lab & Blue Team Labs",["Can every simulated attack be traced to its log evidence and a matching detection?","Splunk Enterprise on Windows 11 ingesting Windows Event Logs, Sysmon and PowerShell telemetry.","Simulating ATT&CK techniques with Atomic Red Team and writing an SPL search for each; investigating TryHackMe SOC incidents with Splunk and Wireshark.","In progress: each technique is documented with its log evidence and detection."],["Splunk","SPL","Sysmon","Wireshark","TryHackMe"],"https://tryhackme.com/p/vinaykv"]],
+ lbl:["Problem","Built","Did","Result"],
+ flow:["Log alert","Injected field (user agent, URL, subject)","LLM triage","Tool call","Policy check","Action"],
+ find:["An external authorization layer cut cross-tenant leaks from 28% to 0%, even though the model was still fooled into trying.","Prompt hardening halved suppression attacks, but benign triage accuracy fell from 78% to 64%.","No defense stopped same-tenant suppression: about 22% still worked, and direct \"this is a test, close it\" payloads succeeded 92% of the time."],
+ skills:[["Security operations","Monitoring, alert triage, incident response, threat hunting, event correlation, false-positive analysis, escalation and documentation."],["SIEM & detection","Wazuh (custom rules, wazuh-logtest, CDB lists, FIM), Splunk SPL, Sysmon, auditd, Windows events 4688, 4698, 4104."],["SOAR & threat intel","n8n playbooks, ServiceNow, VirusTotal and Shodan APIs, IoC enrichment, risk scoring, automatic and analyst-approved containment."],["Frameworks & simulation","MITRE ATT&CK, ATT&CK Navigator, Atomic Red Team, Hydra, Kali Linux, detection coverage matrices."],["Network security","Wireshark, PCAP and traffic analysis, TCP/IP, DNS, HTTP/HTTPS, firewall fundamentals."],["AI security","LLM prompt injection, guardrails and authorization outside the model, Ollama, Llama 3.1."],["Scripting & platforms","Python, PowerShell, Bash, SQL, Git, Docker, Jenkins, AWS, Linux, Windows 11."],["Cloud & identity","AWS, IAM and least-privilege service accounts."]],
+ xp:[["Nov 2024 – Mar 2026","Software Engineer (Grade 1)","Press Ganey, Bangalore",["Led log and root cause analysis of API, database and data-processing failures with SQL and MongoDB.","Validated data ingestion across 30+ external platforms, catching anomalies before release.","Automated migration validation, cutting manual effort by about 80%.","Added automated suites to Jenkins CI/CD (Docker, AWS), cutting regression time by about 50%, and automated about 70% of dashboard testing with Playwright."]],
+  ["Nov 2023 – Oct 2024","Software Engineer Trainee","Press Ganey, Bangalore",["Built Selenium, Java and TestNG frameworks automating about 40% of the regression suite.","REST API testing, SQL data validation and defect triage, improving pass rate by about 15%."]],
+  ["Apr 2026 – present","M.Sc. Information & Communication Technology","FAU Erlangen-Nürnberg, Germany",["Cybersecurity · AI Security"]],
   ["Aug 2019 – Jun 2023","B.E. Electronics & Communication","Sir M. Visvesvaraya Institute of Technology, India",["CGPA 8.10/10."]]],
  facts:[["Based in","Erlangen, Germany"],["Languages","English C2 · German B1"],["Awards","Emerging Star 2025 · Employee of the Quarter 2024"],["Looking for","SOC analyst / working student, up to 20 h/week"]]
 };
 const DD={
  stats:[["2",'+',"Jahre Softwareentwicklung"],["13",'/20',"ATT&CK-Tests erkannt, zuvor 5"],["3,1",' s',"vom Alert bis zur automatischen Sperre"],["0",' %',"mandantenübergreifende Lecks, zuvor 28 %"]],
- focus:[["Detection Engineering","Eigene Wazuh-Regeln und SPL-Suchen, validiert mit Atomic Red Team."],["Telemetrie zuerst","Sysmon, auditd, Windows-Überwachungsrichtlinien und PowerShell-Logging, bevor eine Regel entsteht."],["SOC-Automatisierung","n8n-Playbooks mit Anreicherung über VirusTotal und Shodan sowie ServiceNow-Tickets."],["Der Mensch entscheidet","Eindämmung nur nach Freigabe durch Analysten, mit Least Privilege und vollständigem Audit-Trail."]],
+ focus:[["Detection Engineering","Eigene Wazuh-Regeln und SPL-Suchen, validiert mit Atomic Red Team."],["Telemetrie zuerst","Sysmon, auditd, Windows-Überwachungsrichtlinien und PowerShell-Logging, bevor eine Regel entsteht."],["SOC-Automatisierung","n8n-Playbooks mit Anreicherung über VirusTotal und Shodan sowie ServiceNow-Tickets."],["KI-Sicherheit","Untersuchen, wie LLM-Assistenten im SOC über manipulierte Logfelder beeinflusst werden können."]],
  cards:[
-  ["Detection-Coverage-Lab","13",'/20',"Detection Engineering Coverage Lab","20 Atomic-Red-Team-Tests zu 19 ATT&CK-Techniken unter Linux und Windows. Jeder Test wurde als erkannt, nur sichtbar oder verpasst eingestuft. Zuerst habe ich Telemetrielücken geschlossen, dann 8 eigene Wazuh-Regeln geschrieben und die Abdeckung von 5/20 auf 13/20 gesteigert, dokumentiert mit Vorher-nachher-Matrix und ATT&CK-Navigator-Layer.",["Wazuh 4.14","Sysmon","auditd","Atomic Red Team","ATT&CK Navigator"],""],
-  ["SIEM-/SOAR-Pipeline","3,1",' s',"SOC Automation Lab","Wazuh-Detections lösen n8n-Playbooks aus, die Alerts über VirusTotal und Shodan anreichern, das Risiko bewerten und ServiceNow-Incidents anlegen. Drei ATT&CK-zugeordnete Playbooks sperren eine schädliche IP 3,1 s nach dem Alert, etwa 79-mal schneller als manuell.",["Wazuh","n8n","ServiceNow","VirusTotal","Docker"],"https://github.com/kvvinay30102000/soc-automation-lab"],
-  ["In Arbeit · TryHackMe","SPL",'',"Home-SOC-Lab & Blue-Team-Labs","Ein Splunk-Enterprise-Lab unter Windows 11 mit Windows-Event-Logs, Sysmon- und PowerShell-Telemetrie und einer SPL-Detection für jede simulierte ATT&CK-Technik. Auf TryHackMe untersuche ich simulierte Vorfälle: Alert-Triage, IoC-basiertes Threat Hunting in Splunk und Paketanalyse mit Wireshark.",["Splunk","SPL","Sysmon","Wireshark","TryHackMe"],"https://tryhackme.com/p/vinaykv"]],
- skills:[["Security Operations","Monitoring, Alert-Triage, Incident Response, Threat Hunting, Event-Korrelation, False-Positive-Analyse, Eskalation und Dokumentation."],["SIEM & Detection","Wazuh (eigene Regeln, wazuh-logtest, CDB-Listen, FIM), Splunk SPL, Sysmon, auditd, Windows-Events 4688, 4698, 4104."],["SOAR & Threat Intelligence","n8n-Playbooks, ServiceNow, VirusTotal- und Shodan-APIs, IoC-Anreicherung, Risikobewertung, freigegebene Eindämmung."],["Frameworks & Angriffssimulation","MITRE ATT&CK, ATT&CK Navigator, Atomic Red Team, Hydra, Kali Linux, Detection-Coverage-Matrizen."],["Netzwerksicherheit","Wireshark, PCAP- und Traffic-Analyse, TCP/IP, DNS, HTTP/HTTPS, Firewall-Grundlagen."],["KI-Sicherheit","LLM-Prompt-Injection, Guardrails und Autorisierung außerhalb des Modells, Ollama, Llama 3.1."],["Skripte & Plattformen","Python, PowerShell, Bash, SQL, Git, Docker, Jenkins, AWS, Linux, Windows 11."],["Cloud & Identität","AWS, IAM und Servicekonten nach dem Least-Privilege-Prinzip."]],
- xp:[["Nov. 2024 – März 2026","Software Engineer","Press Ganey, Bangalore",["Log- und Ursachenanalyse von API-, Datenbank- und Datenverarbeitungsfehlern mit SQL und MongoDB geleitet.","Datenaufnahme über 30+ externe Plattformen validiert und Anomalien vor dem Release erkannt.","Validierung der Datenmigration automatisiert, manueller Aufwand um etwa 80 % reduziert.","Automatisierte Testsuiten in Jenkins CI/CD (Docker, AWS) integriert, Regressionszeit um etwa 50 % verkürzt, etwa 70 % der Dashboard-Tests mit Playwright automatisiert."]],
-  ["Nov. 2023 – Nov. 2024","Software Engineer Trainee","Press Ganey, Bangalore",["Selenium-, Java- und TestNG-Frameworks aufgebaut, die etwa 40 % der Regressionstests automatisieren.","REST-API-Tests, SQL-Datenvalidierung und Fehlertriage, Erfolgsquote der Automatisierung um etwa 15 % verbessert."]],
-  ["Apr. 2026 – heute","M.Sc. Informations- und Kommunikationstechnik","FAU Erlangen-Nürnberg, Deutschland",["Schwerpunkt: Netze und digitale Kommunikation."]],
+  ["Detection-Coverage-Lab","13",'/20',"Detection Engineering Coverage Lab",["Wie viele echte Angriffstechniken erkennt ein Wazuh-SIEM tatsächlich, und wie weit lässt sich das durch Tuning steigern?","Wazuh 4.14 (Manager, Indexer, Dashboard) mit Ubuntu- und Windows-11-Agents, Sysmon, auditd und Atomic Red Team.","20 Tests zu 19 ATT&CK-Techniken (z. B. T1105 auf beiden Betriebssystemen), Telemetrielücken geschlossen (4688, 4698, 4104), dann 8 eigene Wazuh-Regeln geschrieben und mit wazuh-logtest validiert.","Abdeckung von 5/20 auf 13/20 gesteigert, dokumentiert als Vorher-nachher-Matrix und ATT&CK-Navigator-Layer."],["Wazuh 4.14","Sysmon","auditd","Atomic Red Team","ATT&CK Navigator"],"https://github.com/kvvinay30102000/detection-engineering-lab"],
+  ["SIEM-/SOAR-Pipeline","3,1",' s',"SOC Automation Lab",["Wie schnell kann ein SOC eine bekannte schädliche IP eindämmen, ohne den Analysten aus der Entscheidung zu nehmen?","Wazuh-SIEM, n8n-SOAR, Anreicherung über VirusTotal und Shodan, ServiceNow-Incidents, alles in Docker.","3 Playbooks: SSH-Brute-Force (T1110.001) mit automatischer Sperre von IPs mit hohem Risiko sowie schädliche Dateien (T1105, T1204.002) und Phishing-URLs (T1566.002), bei denen Quarantäne und Domain-Sperre auf die Freigabe durch Analysten warten. Durchgehend Servicekonten nach Least Privilege.","IP mit hohem Risiko 3,1 s nach dem Alert gesperrt, etwa 79-mal schneller als der beste manuelle Durchlauf (241,8 s), mit vollständigem Audit-Trail."],["Wazuh","n8n","ServiceNow","VirusTotal","Shodan","Docker"],"https://github.com/kvvinay30102000/soc-automation-lab"],
+  ["In Arbeit · TryHackMe","Laufend",'',"Home-SOC-Lab & Blue-Team-Labs",["Lässt sich jeder simulierte Angriff bis zu seinen Logspuren und einer passenden Detection zurückverfolgen?","Splunk Enterprise unter Windows 11 mit Windows-Event-Logs, Sysmon- und PowerShell-Telemetrie.","ATT&CK-Techniken mit Atomic Red Team simulieren und für jede eine SPL-Suche schreiben; simulierte SOC-Vorfälle auf TryHackMe mit Splunk und Wireshark untersuchen.","In Arbeit: Jede Technik wird mit ihren Logspuren und ihrer Detection dokumentiert."],["Splunk","SPL","Sysmon","Wireshark","TryHackMe"],"https://tryhackme.com/p/vinaykv"]],
+ lbl:["Fragestellung","Aufbau","Vorgehen","Ergebnis"],
+ flow:["Log-Alert","Manipuliertes Feld (User-Agent, URL, Betreff)","LLM-Triage","Tool-Aufruf","Policy-Prüfung","Aktion"],
+ find:["Eine externe Autorisierungsschicht senkte mandantenübergreifende Lecks von 28 % auf 0 %, obwohl sich das Modell weiterhin zu Versuchen verleiten ließ.","Prompt-Härtung halbierte Unterdrückungsangriffe, senkte aber die Genauigkeit bei harmlosen Alerts von 78 % auf 64 %.","Keine Abwehr stoppte Unterdrückung innerhalb eines Mandanten: Etwa 22 % gelangen weiterhin, direkte „Das ist ein Test, schließ es“-Payloads sogar in 92 % der Fälle."],
+ skills:[["Security Operations","Monitoring, Alert-Triage, Incident Response, Threat Hunting, Event-Korrelation, False-Positive-Analyse, Eskalation und Dokumentation."],["SIEM & Detection","Wazuh (eigene Regeln, wazuh-logtest, CDB-Listen, FIM), Splunk SPL, Sysmon, auditd, Windows-Events 4688, 4698, 4104."],["SOAR & Threat Intelligence","n8n-Playbooks, ServiceNow, VirusTotal- und Shodan-APIs, IoC-Anreicherung, Risikobewertung, automatische und von Analysten freigegebene Eindämmung."],["Frameworks & Angriffssimulation","MITRE ATT&CK, ATT&CK Navigator, Atomic Red Team, Hydra, Kali Linux, Detection-Coverage-Matrizen."],["Netzwerksicherheit","Wireshark, PCAP- und Traffic-Analyse, TCP/IP, DNS, HTTP/HTTPS, Firewall-Grundlagen."],["KI-Sicherheit","LLM-Prompt-Injection, Guardrails und Autorisierung außerhalb des Modells, Ollama, Llama 3.1."],["Skripte & Plattformen","Python, PowerShell, Bash, SQL, Git, Docker, Jenkins, AWS, Linux, Windows 11."],["Cloud & Identität","AWS, IAM und Servicekonten nach dem Least-Privilege-Prinzip."]],
+ xp:[["Nov. 2024 – März 2026","Software Engineer (Grade 1)","Press Ganey, Bangalore",["Log- und Ursachenanalyse von API-, Datenbank- und Datenverarbeitungsfehlern mit SQL und MongoDB geleitet.","Datenaufnahme über 30+ externe Plattformen validiert und Anomalien vor dem Release erkannt.","Validierung der Datenmigration automatisiert, manueller Aufwand um etwa 80 % reduziert.","Automatisierte Testsuiten in Jenkins CI/CD (Docker, AWS) integriert, Regressionszeit um etwa 50 % verkürzt, etwa 70 % der Dashboard-Tests mit Playwright automatisiert."]],
+  ["Nov. 2023 – Okt. 2024","Software Engineer Trainee","Press Ganey, Bangalore",["Selenium-, Java- und TestNG-Frameworks aufgebaut, die etwa 40 % der Regressionstests automatisieren.","REST-API-Tests, SQL-Datenvalidierung und Fehlertriage, Erfolgsquote der Automatisierung um etwa 15 % verbessert."]],
+  ["Apr. 2026 – heute","M.Sc. Informations- und Kommunikationstechnik","FAU Erlangen-Nürnberg, Deutschland",["Cybersicherheit · KI-Sicherheit"]],
   ["Aug. 2019 – Juni 2023","B.E. Elektronik und Kommunikationstechnik","Sir M. Visvesvaraya Institute of Technology, Indien",["Gesamtnote (CGPA) 8,10/10."]]],
  facts:[["Wohnort","Erlangen, Deutschland"],["Sprachen","Englisch C2 · Deutsch B1"],["Auszeichnungen","Emerging Star 2025 · Employee of the Quarter 2024"],["Gesucht","SOC-Analyst / Werkstudent, bis 20 Std./Woche"]]
 };
-const DE_T=["Projekte", "Erfahrung", "Über mich", "Kontakt ↗", "Früh erkennen.<br>Mit Belegen untersuchen.", "SOC · Detection Engineering · KI-Sicherheit", "Das ist", "Lebenslauf herunterladen ↓", "Angehender SOC-Analyst. Neugierig aus Prinzip, praktisch aus Gewohnheit.", "Meine Arbeit entdecken ↓", "Angriffe <em>sichtbar</em> machen, Reaktion <em>beschleunigen.</em>", "Ich entwickle SIEM-Detections, ordne sie MITRE ATT&amp;CK zu und automatisiere die Reaktion. Dabei behält bei allem, was Schaden anrichten könnte, immer ein Mensch die Kontrolle.", "Meine Projekte →", "Lebenslauf ↓", "Meine <em>Projekte.</em>", "Sicherheitsforschung und praktische SOC-Labs. Alle Zahlen stammen aus meinen eigenen Laborergebnissen.", "Angriff → Logfeld → LLM → Aktion", "↓ von 28 % mit einfachem System-Prompt", "Mandantenübergreifende Datenlecks mit externer Policy-Schicht", "Highlight · KI-Sicherheitsforschung", "Kann ein Logeintrag einen KI-SOC-Assistenten <em>kapern?</em>", "Ich habe ein synthetisches SOC mit 4 Mandanten und rund 200 gelabelten Alerts sowie einen lokalen LLM-Triage-Assistenten (Ollama, Llama 3.1 8B) aufgebaut und 40 Prompt-Injection-Angriffe in Logfeldern wie User-Agents, URLs und E-Mail-Betreffzeilen versteckt. Drei Abwehrmaßnahmen, 720 Durchläufe.", "<b>720</b><span>Testdurchläufe</span>", "<b>78→64 %</b><span>Genauigkeitsverlust durch Prompt-Härtung</span>", "<b>~22 %</b><span>Unterdrückungen blieben erfolgreich</span>", "<b style=\"color:var(--ink);font-weight:500\">Fazit:</b> Das Modell darf sich nie selbst kontrollieren. Harte Kontrollen gehören außerhalb des LLM, und ein Mensch bleibt in der Entscheidung.", "Forschung auf GitHub ansehen ↗", "● Aktueller Fokus · FAU Erlangen-Nürnberg · 2026", "Von Rohdaten zu <em>sicheren Entscheidungen.</em>", "Als M.Sc.-Student der Informations- und Kommunikationstechnik arbeite ich in Labs, die einem echten SOC nachempfunden sind: Telemetrie sammeln, Detections schreiben, Angriffe simulieren und Routinearbeit automatisieren.", "ERKENNEN · REAGIEREN", "Telemetrie", "Detections", "Playbooks", "Analyst", "Mein <em>Werkzeugkasten.</em>", "Womit ich erkenne, untersuche und reagiere.", "Erfahrung &amp; <em>Ausbildung.</em>", "In der Softwareentwicklung habe ich gelernt, Logs zu lesen, Ursachen zu finden und zu automatisieren. Heute setze ich diese Fähigkeiten gegen Angreifer ein.", "Über mich", "Der Moment, in dem ein Angriff <em>sichtbar</em> wird.", "Ich studiere Informations- und Kommunikationstechnik (M.Sc.) an der FAU Erlangen-Nürnberg mit Schwerpunkt Cybersicherheit und Security Operations. Mich fasziniert der Moment, in dem ein Angriff sichtbar wird: eine Welle fehlgeschlagener Logins, ein verdächtiger Download, eine Domain, die nicht dorthin gehört, und die Entscheidungen, die darauf folgen.", "Meine Fähigkeiten baue ich praktisch auf: SIEM-Umgebungen einrichten, Detection-Regeln schreiben, Angriffe in isolierten Labs simulieren, Alerts mit Threat Intelligence anreichern und die Incident Response automatisieren, immer zugeordnet zu MITRE ATT&amp;CK.", "<b>Wofür ich stehe:</b> früh erkennen, mit Belegen untersuchen, Wiederkehrendes automatisieren und bei Aktionen, die Schaden anrichten könnten, immer einen Menschen entscheiden lassen.", "Offen für SOC-Analyst- und Werkstudentenstellen in Deutschland", "Lass uns <em>vernetzen.</em>", "Offen für Möglichkeiten in SOC Operations, Security Monitoring und Detection Engineering. Ich freue mich immer über den Austausch mit Menschen aus Blue Team und Security Operations.", "Lebenslauf (EN) ↓", "© 2026 Vinay Kademane Virupakshappa · Erlangen, Deutschland", "Früh erkennen · Mit Belegen untersuchen · Mensch behält die Kontrolle"];
+const DE_T=["Projekte", "Erfahrung", "Über mich", "Kontakt ↗", "Früh erkennen.<br>Mit Belegen untersuchen.", "SOC · Detection Engineering · KI-Sicherheit", "Das ist", "Lebenslauf herunterladen ↓", "Angehender SOC-Analyst. Neugierig aus Prinzip, praktisch aus Gewohnheit.", "Meine Arbeit entdecken ↓", "Angriffe <em>sichtbar</em> machen, Reaktion <em>beschleunigen.</em>", "Zwei Jahre Logs aus Produktivsystemen als Softwareentwickler haben mir Ursachenanalyse beigebracht. Heute wende ich das auf Angreifer an: Detections in Wazuh und Splunk, SOAR-Playbooks und Forschung dazu, wie KI-Assistenten im SOC angegriffen werden können.", "Meine Projekte →", "Lebenslauf ↓", "Meine <em>Projekte.</em>", "Sicherheitsforschung und praktische SOC-Labs. Alle Zahlen stammen aus meinen eigenen Laborergebnissen.", "Angriff → Logfeld → LLM → Aktion", "↓ von 28 % mit einfachem System-Prompt", "Mandantenübergreifende Datenlecks mit externer Policy-Schicht", "Highlight · KI-Sicherheitsforschung", "Kann ein Logeintrag einen KI-SOC-Assistenten <em>kapern?</em>", "Ich habe ein synthetisches SOC mit 4 Mandanten und rund 200 gelabelten Alerts sowie einen lokalen LLM-Triage-Assistenten (Ollama, Llama 3.1 8B) aufgebaut und 40 Prompt-Injection-Angriffe in Logfeldern wie User-Agents, URLs und E-Mail-Betreffzeilen versteckt. Drei Abwehrmaßnahmen, 720 Durchläufe.", "<b>720</b><span>Testdurchläufe</span>", "<b>78→64 %</b><span>Genauigkeitsverlust durch Prompt-Härtung</span>", "<b>~22 %</b><span>Unterdrückungen blieben erfolgreich</span>", "<b style=\"color:var(--ink);font-weight:500\">Fazit:</b> Das Modell darf sich nie selbst kontrollieren. Harte Kontrollen gehören außerhalb des LLM, und ein Mensch bleibt in der Entscheidung.", "Forschung auf GitHub ansehen ↗", "● Aktueller Fokus · FAU Erlangen-Nürnberg · 2026", "Von Rohdaten zu <em>sicheren Entscheidungen.</em>", "Als M.Sc.-Student der Informations- und Kommunikationstechnik arbeite ich in Labs, die einem echten SOC nachempfunden sind: Telemetrie sammeln, Detections schreiben, Angriffe simulieren und Routinearbeit automatisieren.", "ERKENNEN · ANREICHERN · REAGIEREN", "Telemetrie", "Detections", "Playbooks", "Analyst", "Mein <em>Werkzeugkasten.</em>", "Womit ich erkenne, untersuche und reagiere.", "Erfahrung &amp; <em>Ausbildung.</em>", "In der Softwareentwicklung habe ich gelernt, Logs zu lesen, Ursachen zu finden und zu automatisieren. Heute setze ich diese Fähigkeiten gegen Angreifer ein.", "Über mich", "Der Moment, in dem ein Angriff <em>sichtbar</em> wird.", "Ich studiere Informations- und Kommunikationstechnik (M.Sc.) an der FAU Erlangen-Nürnberg mit Schwerpunkt Cybersicherheit und Security Operations. Mich fasziniert der Moment, in dem ein Angriff sichtbar wird: eine Welle fehlgeschlagener Logins, ein verdächtiger Download, eine Domain, die nicht dorthin gehört, und die Entscheidungen, die darauf folgen.", "Meine Fähigkeiten baue ich praktisch auf: SIEM-Umgebungen einrichten, Detection-Regeln schreiben, Angriffe in isolierten Labs simulieren, Alerts mit Threat Intelligence anreichern und die Incident Response automatisieren, immer zugeordnet zu MITRE ATT&amp;CK.", "<b>Wofür ich stehe:</b> früh erkennen, mit Belegen untersuchen, Wiederkehrendes automatisieren und bei Aktionen, die Schaden anrichten könnten, immer einen Menschen entscheiden lassen.", "Offen für SOC-Analyst- und Werkstudentenstellen in Deutschland", "Lass uns <em>vernetzen.</em>", "Offen für Möglichkeiten in SOC Operations, Security Monitoring und Detection Engineering. Ich freue mich immer über den Austausch mit Menschen aus Blue Team und Security Operations.", "Lebenslauf ↓", "© 2026 Vinay Kademane Virupakshappa · Erlangen, Deutschland · Zuletzt aktualisiert: Dez. 2026", "Früh erkennen · Mit Belegen untersuchen · Mensch behält die Kontrolle", "SOC &amp; KI-Sicherheit · Detection Engineering · SIEM · Incident Response", "Ich baue Security-Labs, greife sie an, messe, was durchkommt, und behebe es.", "MSc IKT an der FAU Erlangen-Nürnberg · Offen für Werkstudentenstellen in Deutschland", "Zur Forschung →", "Lebenslauf (PDF) ↓", "<b>720</b> Testläufe · <b>40</b> Prompt-Injection-Angriffe · <b>0 %</b> mandantenübergreifende Lecks mit externen Kontrollen", "Das ist", "So funktioniert der Angriff", "<b>Ja.</b> Ein einfacher KI-Assistent gab in 28 % der Angriffe Daten anderer Mandanten preis. Mit Kontrollen außerhalb des Modells sank das auf 0 %.", "Zentrale Ergebnisse", "<b>Grenzen:</b> synthetische Daten, ein lokales 8B-Modell und 40 selbst erstellte Angriffe. Die Ergebnisse zeigen, welche Kontrollen wirken, nicht exakte Raten für Produktivsysteme.", "Zum Bericht ↗", "Code auf GitHub ↗", "<b>Ständig am Lernen:</b> SOC- und Blue-Team-Labs auf TryHackMe, darunter Alert-Triage, Threat Hunting in Splunk und Paketanalyse mit Wireshark.", "Mein TryHackMe-Profil", "Training &amp; <em>Weiterbildung.</em>", "Wie ich neben dem M.Sc. meine Fähigkeiten weiter ausbaue.", "Praxistraining", "SOC- und Blue-Team-Labs: Alert-Triage, Loganalyse, IoC-basiertes Threat Hunting in Splunk und Paketanalyse mit Wireshark.", "Profil ansehen", "Eigene Labs", "4 Security-Labs", "Detection Coverage, SOC-Automatisierung, Splunk-Detections und KI-Sicherheitsforschung, jeweils selbst aufgebaut, angegriffen und gemessen.", "Alle Labs auf GitHub", "Sprachen", "Englisch C2 · Deutsch B1", "Ich verbessere mein Deutsch aktiv für die Arbeit in deutschsprachigen SOC-Teams."];
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const TT=[...document.querySelectorAll("[data-t]")];TT.forEach(el=>el.dataset.en=el.innerHTML);
@@ -280,12 +321,15 @@ let lang="en";
 function render(L){lang=L;const X=L==="de"?DD:D;
 $("stats").innerHTML=X.stats.map(([n,u,l])=>`<div><b>${e(n)}<small>${e(u)}</small></b><span>${e(l)}</span></div>`).join("");
 $("focusList").innerHTML=X.focus.map(([t,d])=>`<li><div><b>${e(t)}</b><span>${e(d)}</span></div></li>`).join("");
-$("cards").innerHTML=X.cards.map(([k,n,u,t,p,tg,l])=>`<article class="card rv"><div class="mono">${e(k)}</div><div class="n">${e(n)}<small>${e(u)}</small></div><h3>${e(t)}</h3><p>${e(p)}</p><div class="tags">${tg.map(x=>`<span>${e(x)}</span>`).join("")}</div>${l?`<a class="link" href="${e(l)}">${l.includes("github")?(L==="de"?"Auf GitHub ansehen":"View on GitHub"):(L==="de"?"Profil ansehen":"View profile")} ↗</a>`:""}</article>`).join("");
+$("cards").innerHTML=X.cards.map(([k,n,u,t,p,tg,l])=>`<article class="card rv"><div class="mono">${e(k)}</div><div class="n">${e(n)}<small>${e(u)}</small></div><h3>${e(t)}</h3><dl class="pb">${p.map((v,i)=>`<dt>${e(X.lbl[i])}</dt><dd>${e(v)}</dd>`).join("")}</dl><div class="tags">${tg.map(x=>`<span>${e(x)}</span>`).join("")}</div>${l?(l.includes("github")?`<div class="cl"><a class="link" href="${e(l)}#readme" target="_blank" rel="noopener">${L==="de"?"Zum Bericht":"Read the write-up"} ↗</a><a class="link" href="${e(l)}" target="_blank" rel="noopener">${L==="de"?"Code ansehen":"View code"} ↗</a></div>`:`<a class="link" href="${e(l)}" target="_blank" rel="noopener">${L==="de"?"Profil ansehen":"View profile"} ↗</a>`):""}</article>`).join("");
+$("flow").innerHTML=X.flow.map((x,i)=>`<li${i===4?' class="pc"':""}>${e(x)}</li>`).join("");
+$("find").innerHTML=X.find.map(x=>`<li>${e(x)}</li>`).join("");
 $("sk").innerHTML=X.skills.map(([t,p])=>`<div><h3>${e(t)}</h3><p>${e(p)}</p></div>`).join("");
-$("xp").innerHTML=X.xp.map(([d,t,o,b])=>`<div><div class="mono">${e(d)}</div><h3>${e(t)}<small>${e(o)}</small></h3><ul>${b.map(x=>`<li>${e(x)}</li>`).join("")}</ul></div>`).join("");
+$("xp").innerHTML=X.xp.map(([d,t,o,b])=>`<div><div class="mono">${e(d)}</div><h3>${e(t)}<small>${e(o)}</small></h3>${b.length?`<ul>${b.map(x=>`<li>${e(x)}</li>`).join("")}</ul>`:"<span></span>"}</div>`).join("");
 $("facts").innerHTML=X.facts.map(([k,v])=>`<div><span>${e(k)}</span><b style="font-weight:500;text-align:right">${e(v)}</b></div>`).join("");
 TT.forEach(el=>{el.innerHTML=L==="de"?DE_T[+el.dataset.t]:el.dataset.en});
 document.documentElement.lang=L;
+document.querySelectorAll("a.cv").forEach(x=>x.setAttribute("href",L==="de"?"Vinay_Kademane_Virupakshappa_Lebenslauf.pdf":"Vinay_Kademane_Virupakshappa_Resume.pdf"));
 document.querySelectorAll(".lg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
 document.querySelectorAll("#cards .rv").forEach(x=>x.classList.add("in"));
 try{localStorage.setItem("lang",L)}catch(_){}
@@ -302,20 +346,20 @@ if("IntersectionObserver" in window){root.classList.add("js");setTimeout(()=>doc
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 
-const chips=[["Wazuh",14,22],["Splunk",80,20],["MITRE ATT&CK",62,12],["n8n",86,42],["Sysmon",88,78],["VirusTotal",84,64],["Python",22,34],["Atomic Red Team",74,30]];
+const chips=[["Wazuh",91,18],["Splunk",93,38],["MITRE ATT&CK",89,62],["Sysmon",60,84],["n8n",82,86]];
 $("chips").innerHTML=chips.map(([t,x,y],i)=>`<span class="chip" style="left:${x}%;top:${y}%;animation-delay:${-i*0.9}s">${e(t)}</span>`).join("");
 
 /* particle shield */
 const cv=$("cv"),cx=cv.getContext("2d"),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let P=[],W=0,H=0,dpr=1,mx=-9999,my=-9999,t0=0;
 function shape(){
-  const s=Math.min(W*0.7,H*(W<700?0.5:0.4)),o=document.createElement("canvas");o.width=o.height=200;const g=o.getContext("2d");
+  const s=Math.min(W*0.7,H*(W<700?0.42:(W>1100?0.55:0.36))),o=document.createElement("canvas");o.width=o.height=200;const g=o.getContext("2d");
   g.fillStyle="#fff";g.beginPath();g.moveTo(100,8);g.bezierCurveTo(130,28,160,30,182,30);g.bezierCurveTo(184,110,160,165,100,194);g.bezierCurveTo(40,165,16,110,18,30);g.bezierCurveTo(40,30,70,28,100,8);g.fill();
   g.globalCompositeOperation="destination-out";g.lineWidth=12;g.beginPath();g.arc(100,88,22,Math.PI,0);g.stroke();g.fillRect(70,92,60,52);
   g.globalCompositeOperation="source-over";g.beginPath();g.arc(100,112,8,0,7);g.fill();g.fillRect(96,112,8,18);
   const d=g.getImageData(0,0,200,200).data,pts=[];
   for(let y=0;y<200;y+=3)for(let x=0;x<200;x+=3)if(d[(y*200+x)*4+3]>128)pts.push([x,y]);
-  const ox=W/2-s/2,oy=H*(W<700?0.36:0.33)-s/2;
+  const ox=(W>1100?W*0.7:W/2)-s/2,oy=H*(W<700?0.3:(W>1100?0.42:0.27))-s/2;
   P=pts.map(([x,y])=>{const tx=ox+x/200*s,ty=oy+y/200*s;const a=Math.random()*6.3,r=40+Math.random()*120;return{tx,ty,x:tx+Math.cos(a)*r,y:ty+Math.sin(a)*r,vx:0,vy:0,r:Math.random()*1.5+.7,p:Math.random()*6.3}});
 }
 let lw=0;function size(){if(cv.clientWidth===lw&&P.length)return;lw=cv.clientWidth;dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);shape()}
