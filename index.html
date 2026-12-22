@@ -185,7 +185,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px"><a data-t="12" class="pill a" href="#work">See my projects →</a><a data-t="13" class="pill cv" href="Vinay_Kademane_Virupakshappa_Resume.pdf" download>Resume ↓</a></div>
     </div>
   </div>
-  <div class="stats rv" id="stats"><div><b>2<small>+</small></b><span>years in software engineering</span></div><div><b>13<small>/20</small></b><span>ATT&amp;CK tests detected, up from 5</span></div><div><b>3.1<small> s</small></b><span>from alert to automated block</span></div><div><b>0<small>%</small></b><span>cross-tenant leaks, down from 28%</span></div></div>
+  <div class="stats rv" id="stats"><div><b>2<small>+</small></b><span>years in software engineering</span></div><div><b>6<small></small></b><span>security projects, each built and tested by me</span></div><div><b>20<small> h</small></b><span>per week available as a working student</span></div><div><b>B1<small></small></b><span>German, with English at C2</span></div></div>
 </div></section>
 
 <section id="work"><div class="wrap">
@@ -265,7 +265,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <script>
 {
 const D={
- stats:[["2",'+',"years in software engineering"],["13",'/20',"ATT&CK tests detected, up from 5"],["3.1",' s',"from alert to automated block"],["0",'%',"cross-tenant leaks, down from 28%"]],
+ stats:[["2",'+',"years in software engineering"],["#",'',"security projects, each built and tested by me"],["20",' h',"per week available as a working student"],["B1",'',"German, with English at C2"]],
  focus:[["Detection engineering","Custom Wazuh rules and SPL searches, validated against Atomic Red Team."],["Telemetry first","Sysmon, auditd, Windows audit policy and PowerShell logging before any rule."],["SOC automation","n8n playbooks with VirusTotal and Shodan enrichment and ServiceNow cases."],["AI security","Testing how LLM assistants in the SOC can be manipulated through attacker-controlled log fields."]],
  cards:[
   ["AI security research","0",'%',"Prompt Injection in AI SOC Assistants",["Can an attacker hide instructions in a log entry and hijack an AI assistant that triages SOC alerts?","A synthetic 4-tenant SOC with about 200 labelled alerts and a local LLM triage assistant (Ollama, Llama 3.1 8B).","Hid 40 prompt-injection attacks in log fields such as user agents, URLs and email subjects, then tested three defenses across 720 runs.","A plain assistant leaked other tenants' data in 28% of attacks; an external authorization layer cut that to 0%. Prompt hardening halved suppression attacks but dropped benign triage accuracy from 78% to 64%, and about 22% of same-tenant suppression still got through."],["Ollama","Llama 3.1 8B","Prompt Injection","LLM Security","Multi-tenant SOC"],"https://github.com/kvvinay30102000/soc-prompt-injection"],
@@ -285,7 +285,7 @@ const D={
  facts:[["Based in","Erlangen, Germany"],["Languages","English C2 · German B1"],["Awards","Emerging Star 2025 · Employee of the Quarter 2024"],["Looking for","SOC analyst / working student, up to 20 h/week"]]
 };
 const DD={
- stats:[["2",'+',"Jahre Softwareentwicklung"],["13",'/20',"ATT&CK-Tests erkannt, zuvor 5"],["3,1",' s',"vom Alert bis zur automatischen Sperre"],["0",' %',"mandantenübergreifende Lecks, zuvor 28 %"]],
+ stats:[["2",'+',"Jahre Softwareentwicklung"],["#",'',"Security-Projekte, alle selbst aufgebaut und getestet"],["20",' Std.',"pro Woche als Werkstudent verfügbar"],["B1",'',"Deutsch, Englisch auf C2-Niveau"]],
  focus:[["Detection Engineering","Eigene Wazuh-Regeln und SPL-Suchen, validiert mit Atomic Red Team."],["Telemetrie zuerst","Sysmon, auditd, Windows-Überwachungsrichtlinien und PowerShell-Logging, bevor eine Regel entsteht."],["SOC-Automatisierung","n8n-Playbooks mit Anreicherung über VirusTotal und Shodan sowie ServiceNow-Tickets."],["KI-Sicherheit","Untersuchen, wie LLM-Assistenten im SOC über manipulierte Logfelder beeinflusst werden können."]],
  cards:[
   ["KI-Sicherheitsforschung","0",' %',"Prompt Injection in KI-SOC-Assistenten",["Kann ein Angreifer Anweisungen in einem Logeintrag verstecken und so einen KI-Assistenten kapern, der SOC-Alerts triagiert?","Ein synthetisches SOC mit 4 Mandanten und rund 200 gelabelten Alerts sowie ein lokaler LLM-Triage-Assistent (Ollama, Llama 3.1 8B).","40 Prompt-Injection-Angriffe in Logfeldern wie User-Agents, URLs und E-Mail-Betreffzeilen versteckt und drei Abwehrmaßnahmen in 720 Durchläufen getestet.","Ein einfacher Assistent gab in 28 % der Angriffe Daten anderer Mandanten preis; eine externe Autorisierungsschicht senkte das auf 0 %. Prompt-Härtung halbierte Unterdrückungsangriffe, senkte aber die Triage-Genauigkeit bei harmlosen Alerts von 78 % auf 64 %, und rund 22 % der Unterdrückungen im selben Mandanten blieben erfolgreich."],["Ollama","Llama 3.1 8B","Prompt Injection","LLM-Sicherheit","Multi-Tenant-SOC"],"https://github.com/kvvinay30102000/soc-prompt-injection"],
@@ -310,7 +310,7 @@ const $=id=>document.getElementById(id);
 const TT=[...document.querySelectorAll("[data-t]")];TT.forEach(el=>el.dataset.en=el.innerHTML);
 let lang="en";
 function render(L){lang=L;const X=L==="de"?DD:D;
-$("stats").innerHTML=X.stats.map(([n,u,l])=>`<div><b>${e(n)}<small>${e(u)}</small></b><span>${e(l)}</span></div>`).join("");
+$("stats").innerHTML=X.stats.map(([n,u,l])=>`<div><b>${e(n==="#"?X.cards.length:n)}<small>${e(u)}</small></b><span>${e(l)}</span></div>`).join("");
 $("focusList").innerHTML=X.focus.map(([t,d])=>`<li><div><b>${e(t)}</b><span>${e(d)}</span></div></li>`).join("");
 $("cards").innerHTML=X.cards.map(([k,n,u,t,p,tg,l])=>`<article class="card rv"><div class="mono">${e(k)}</div><div class="n">${e(n)}<small>${e(u.split("|")[0])}</small>${u.includes("|")?`<span class="cap">${e(u.split("|")[1])}</span>`:""}</div><h3>${e(t)}</h3><dl class="pb">${p.map((v,i)=>`<dt>${e(X.lbl[i])}</dt><dd>${Array.isArray(v)?`<ul>${v.map(x=>`<li>${e(x)}</li>`).join("")}</ul>`:e(v)}</dd>`).join("")}</dl><div class="tags">${tg.map(x=>`<span>${e(x)}</span>`).join("")}</div>${l?(l.includes("github")?`<div class="cl"><a class="link" href="${e(l)}#readme" target="_blank" rel="noopener">${L==="de"?"Zum Bericht":"Read the write-up"} ↗</a><a class="link" href="${e(l)}" target="_blank" rel="noopener">${L==="de"?"Code ansehen":"View code"} ↗</a></div>`:`<a class="link" href="${e(l)}" target="_blank" rel="noopener">${L==="de"?"Profil ansehen":"View profile"} ↗</a>`):""}</article>`).join("");
 $("sk").innerHTML=X.skills.map(([t,p])=>`<div><h3>${e(t)}</h3><p>${e(p)}</p></div>`).join("");
